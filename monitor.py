@@ -105,7 +105,7 @@ def fetch_x(queries, threads, days, profile_dir):
 
 def flag(text: str, risk_terms):
     low = text.lower()
-    hits = [t for t in risk_terms if t in low]
+    hits = [t for t in risk_terms if re.search(rf"\b{re.escape(t)}\b", low)]
     return hits
 
 def write_report(news, xposts, cfg, days):
@@ -167,6 +167,7 @@ def selftest():
     assert items[0]["published"].year == 2026
     assert flag("ECI sends legal notice over leak", ["legal", "leak"]) == ["legal", "leak"]
     assert flag("nice work", ["legal"]) == []
+    assert flag("first look, confirms plan", ["fir"]) == []
     print("selftest ok")
 
 def main():
