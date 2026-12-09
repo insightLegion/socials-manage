@@ -45,7 +45,7 @@ so they never reach this public repo. only the code and `drafts/posts.md` (your 
 
 ## Compiled effect GIFs
 
-`combine.py` joins the clean effect GIFs (from `gifcap.py`) into one loop per page and format. At each join the last frame of one part is compared with the first frame of the next; if they differ, crossfade frames are generated. It writes a GIF (under 15 MB) and an MP4 for each loop, plus `index.json`.
+`combine.py` joins the clean effect GIFs (from `gifcap.py`) into one full loop per page (up-eci, the-eci-project, home) and format (16:9, 1:1, 4:5, phone), in the order the sections scroll on labs.s1d.me. A part made in another format is letterboxed. At each join the last frame of one part is compared with the first frame of the next; if they differ, crossfade frames are generated. It writes a GIF (under 15 MB) and an MP4 for each loop, plus `index.json`.
 
 ```
 ~/.venvs/gifs/bin/python combine.py ~/Downloads/gifs/refined compiled           # all
