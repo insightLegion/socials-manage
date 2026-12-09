@@ -1,0 +1,908 @@
+[
+ {
+  "name": "eci-hero-booth-map",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1200,
+  "vh": 675,
+  "css": "body *{visibility:hidden!important}canvas{visibility:visible!important}",
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) { const P = C.prototype, mt = P.measureText, fr = P.fillRect; P.fillText = P.strokeText = function () { this.__m = 0; }; P.measureText = function () { this.__m = 1; return mt.apply(this, arguments); }; P.fillRect = function (x, y, w, h) { if (this.__m && Math.abs(h) <= 40) { this.__m = 0; return; } return fr.apply(this, arguments); }; };(() => { const of = window.fetch, g = {}; window.__go = k => g[k] && g[k].go(); for (const k of ['booths-a', 'booths-b']) { g[k] = {}; g[k].p = new Promise(r => g[k].go = r); } window.fetch = function (u, ...a) { const p = of.call(this, u, ...a), s = String((u && u.url) || u); for (const k in g) if (s.includes('/data/' + k)) return p.then(r => r.arrayBuffer()).then(b => g[k].p.then(() => new Response(b))); return p; }; })();",
+  "clip": "#hero-cv",
+  "settle": 0,
+  "pre": [
+   {
+    "wait": 2500
+   },
+   {
+    "eval": "__go('booths-a')"
+   }
+  ],
+  "act": [
+   {
+    "wait": 1200
+   },
+   {
+    "eval": "__go('booths-b')"
+   },
+   {
+    "wait": 2600
+   }
+  ]
+ },
+ {
+  "name": "eci-hero-paper-night",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1200,
+  "vh": 675,
+  "css": "body *{visibility:hidden!important}canvas{visibility:visible!important}",
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) { const P = C.prototype, mt = P.measureText, fr = P.fillRect; P.fillText = P.strokeText = function () { this.__m = 0; }; P.measureText = function () { this.__m = 1; return mt.apply(this, arguments); }; P.fillRect = function (x, y, w, h) { if (this.__m && Math.abs(h) <= 40) { this.__m = 0; return; } return fr.apply(this, arguments); }; }",
+  "clip": "#hero-cv",
+  "pre": [
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "wait": 300
+   },
+   {
+    "eval": "document.querySelector(\".mode button[data-mode='night']\").click()"
+   },
+   {
+    "wait": 2200
+   },
+   {
+    "eval": "document.querySelector(\".mode button[data-mode='paper']\").click()"
+   },
+   {
+    "wait": 1800
+   }
+  ]
+ },
+ {
+  "name": "eci-india-to-bihar-3d",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1200,
+  "vh": 675,
+  "css": "body *{visibility:hidden!important}canvas{visibility:visible!important}",
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) { const P = C.prototype, mt = P.measureText, fr = P.fillRect; P.fillText = P.strokeText = function () { this.__m = 0; }; P.measureText = function () { this.__m = 1; return mt.apply(this, arguments); }; P.fillRect = function (x, y, w, h) { if (this.__m && Math.abs(h) <= 40) { this.__m = 0; return; } return fr.apply(this, arguments); }; }",
+  "clip": [
+   0,
+   50,
+   1200,
+   625
+  ],
+  "pre": [
+   {
+    "scroll": "#st-a .step[data-i='0']+0.5",
+    "dy": -338
+   },
+   {
+    "wait": 8000
+   },
+   {
+    "scroll": "#st-a .step[data-i='0']+0.9",
+    "dy": -338
+   },
+   {
+    "wait": 1200
+   }
+  ],
+  "act": [
+   {
+    "wait": 100
+   },
+   {
+    "scroll": "#st-a .step[data-i='1']+0.5",
+    "dy": -338,
+    "dur": 900
+   },
+   {
+    "wait": 3600
+   }
+  ]
+ },
+ {
+  "name": "eci-bihar-bars-loop",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1200,
+  "vh": 675,
+  "css": "body *{visibility:hidden!important}canvas{visibility:visible!important}",
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) { const P = C.prototype, mt = P.measureText, fr = P.fillRect; P.fillText = P.strokeText = function () { this.__m = 0; }; P.measureText = function () { this.__m = 1; return mt.apply(this, arguments); }; P.fillRect = function (x, y, w, h) { if (this.__m && Math.abs(h) <= 40) { this.__m = 0; return; } return fr.apply(this, arguments); }; }",
+  "clip": [
+   0,
+   50,
+   1200,
+   625
+  ],
+  "pre": [
+   {
+    "scroll": "#st-a .step[data-i='1']+0.3",
+    "dy": -338
+   },
+   {
+    "wait": 8000
+   },
+   {
+    "scroll": "#st-a .step[data-i='1']",
+    "dy": -270
+   },
+   {
+    "wait": 2500
+   }
+  ],
+  "act": [
+   {
+    "wait": 200
+   },
+   {
+    "scroll": "#st-a .step[data-i='1']",
+    "dy": 94,
+    "dur": 2500
+   },
+   {
+    "wait": 1000
+   }
+  ],
+  "pingpong": true
+ },
+ {
+  "name": "eci-bihar-to-india-spread",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1200,
+  "vh": 675,
+  "css": "body *{visibility:hidden!important}canvas{visibility:visible!important}",
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) { const P = C.prototype, mt = P.measureText, fr = P.fillRect; P.fillText = P.strokeText = function () { this.__m = 0; }; P.measureText = function () { this.__m = 1; return mt.apply(this, arguments); }; P.fillRect = function (x, y, w, h) { if (this.__m && Math.abs(h) <= 40) { this.__m = 0; return; } return fr.apply(this, arguments); }; }",
+  "clip": [
+   0,
+   50,
+   1200,
+   625
+  ],
+  "pre": [
+   {
+    "scroll": "#st-a .step[data-i='2']+0.5",
+    "dy": -338
+   },
+   {
+    "wait": 8000
+   },
+   {
+    "scroll": "#st-a .step[data-i='2']+0.9",
+    "dy": -338
+   },
+   {
+    "wait": 1200
+   }
+  ],
+  "act": [
+   {
+    "wait": 100
+   },
+   {
+    "scroll": "#st-a .step[data-i='3']+0.5",
+    "dy": -338,
+    "dur": 900
+   },
+   {
+    "wait": 3200
+   }
+  ]
+ },
+ {
+  "name": "eci-orange-to-navy",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1200,
+  "vh": 675,
+  "css": "body *{visibility:hidden!important}canvas{visibility:visible!important}",
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) { const P = C.prototype, mt = P.measureText, fr = P.fillRect; P.fillText = P.strokeText = function () { this.__m = 0; }; P.measureText = function () { this.__m = 1; return mt.apply(this, arguments); }; P.fillRect = function (x, y, w, h) { if (this.__m && Math.abs(h) <= 40) { this.__m = 0; return; } return fr.apply(this, arguments); }; }",
+  "clip": [
+   0,
+   50,
+   1200,
+   625
+  ],
+  "pre": [
+   {
+    "scroll": "#st-a .step[data-i='3']+0.5",
+    "dy": -338
+   },
+   {
+    "wait": 8000
+   },
+   {
+    "scroll": "#st-a .step[data-i='3']+0.9",
+    "dy": -338
+   },
+   {
+    "wait": 1200
+   }
+  ],
+  "act": [
+   {
+    "wait": 100
+   },
+   {
+    "scroll": "#st-a .step[data-i='4']+0.5",
+    "dy": -338,
+    "dur": 900
+   },
+   {
+    "wait": 2400
+   }
+  ]
+ },
+ {
+  "name": "eci-spread-night",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1200,
+  "vh": 675,
+  "css": "body *{visibility:hidden!important}canvas{visibility:visible!important}",
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) { const P = C.prototype, mt = P.measureText, fr = P.fillRect; P.fillText = P.strokeText = function () { this.__m = 0; }; P.measureText = function () { this.__m = 1; return mt.apply(this, arguments); }; P.fillRect = function (x, y, w, h) { if (this.__m && Math.abs(h) <= 40) { this.__m = 0; return; } return fr.apply(this, arguments); }; }",
+  "clip": [
+   0,
+   50,
+   1200,
+   625
+  ],
+  "max_mb": 12,
+  "pre": [
+   {
+    "eval": "document.querySelector(\".mode button[data-mode='night']\").click()"
+   },
+   {
+    "scroll": "#st-a .step[data-i='2']+0.5",
+    "dy": -338
+   },
+   {
+    "wait": 8000
+   },
+   {
+    "scroll": "#st-a .step[data-i='2']+0.9",
+    "dy": -338
+   },
+   {
+    "wait": 1200
+   }
+  ],
+  "act": [
+   {
+    "wait": 100
+   },
+   {
+    "scroll": "#st-a .step[data-i='3']+0.5",
+    "dy": -338,
+    "dur": 900
+   },
+   {
+    "wait": 2600
+   },
+   {
+    "scroll": "#st-a .step[data-i='4']+0.5",
+    "dy": -338,
+    "dur": 900
+   },
+   {
+    "wait": 2400
+   }
+  ]
+ },
+ {
+  "name": "eci-lucknow-3d",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1200,
+  "vh": 675,
+  "css": "body *{visibility:hidden!important}canvas{visibility:visible!important}",
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) { const P = C.prototype, mt = P.measureText, fr = P.fillRect; P.fillText = P.strokeText = function () { this.__m = 0; }; P.measureText = function () { this.__m = 1; return mt.apply(this, arguments); }; P.fillRect = function (x, y, w, h) { if (this.__m && Math.abs(h) <= 40) { this.__m = 0; return; } return fr.apply(this, arguments); }; }",
+  "clip": "#lko-cv",
+  "pre": [
+   {
+    "scroll": ".lko-pin",
+    "dy": 1
+   },
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "wait": 100
+   },
+   {
+    "scroll": ".lko-pin",
+    "dy": 425,
+    "dur": 2600
+   },
+   {
+    "wait": 1200
+   }
+  ]
+ },
+ {
+  "name": "eci-hex-fly-loop",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1200,
+  "vh": 675,
+  "css": "body *{visibility:hidden!important}canvas{visibility:visible!important}",
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) { const P = C.prototype, mt = P.measureText, fr = P.fillRect; P.fillText = P.strokeText = function () { this.__m = 0; }; P.measureText = function () { this.__m = 1; return mt.apply(this, arguments); }; P.fillRect = function (x, y, w, h) { if (this.__m && Math.abs(h) <= 40) { this.__m = 0; return; } return fr.apply(this, arguments); }; }",
+  "clip": [
+   0,
+   50,
+   1200,
+   625
+  ],
+  "pingpong": true,
+  "pre": [
+   {
+    "scroll": "#st-v .step[data-i='0']+0.5",
+    "dy": -338
+   },
+   {
+    "wait": 8000
+   },
+   {
+    "scroll": "#st-v .step[data-i='0']+0.9",
+    "dy": -338
+   },
+   {
+    "wait": 1200
+   }
+  ],
+  "act": [
+   {
+    "wait": 100
+   },
+   {
+    "scroll": "#st-v .step[data-i='1']+0.5",
+    "dy": -338,
+    "dur": 900
+   },
+   {
+    "wait": 1000
+   }
+  ]
+ },
+ {
+  "name": "eci-hex-regroup",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1200,
+  "vh": 675,
+  "css": "body *{visibility:hidden!important}canvas{visibility:visible!important}",
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) { const P = C.prototype, mt = P.measureText, fr = P.fillRect; P.fillText = P.strokeText = function () { this.__m = 0; }; P.measureText = function () { this.__m = 1; return mt.apply(this, arguments); }; P.fillRect = function (x, y, w, h) { if (this.__m && Math.abs(h) <= 40) { this.__m = 0; return; } return fr.apply(this, arguments); }; }",
+  "clip": [
+   0,
+   50,
+   1200,
+   625
+  ],
+  "pre": [
+   {
+    "scroll": "#st-v .step[data-i='1']+0.5",
+    "dy": -338
+   },
+   {
+    "wait": 8000
+   },
+   {
+    "scroll": "#st-v .step[data-i='1']+0.9",
+    "dy": -338
+   },
+   {
+    "wait": 1200
+   }
+  ],
+  "act": [
+   {
+    "wait": 100
+   },
+   {
+    "scroll": "#st-v .step[data-i='2']+0.5",
+    "dy": -338,
+    "dur": 900
+   },
+   {
+    "wait": 1800
+   }
+  ]
+ },
+ {
+  "name": "eci-india-to-bihar-3d-sq",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1080,
+  "vh": 1130,
+  "css": "body *{visibility:hidden!important}canvas{visibility:visible!important}",
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) { const P = C.prototype, mt = P.measureText, fr = P.fillRect; P.fillText = P.strokeText = function () { this.__m = 0; }; P.measureText = function () { this.__m = 1; return mt.apply(this, arguments); }; P.fillRect = function (x, y, w, h) { if (this.__m && Math.abs(h) <= 40) { this.__m = 0; return; } return fr.apply(this, arguments); }; }",
+  "clip": [
+   0,
+   50,
+   1080,
+   1080
+  ],
+  "pre": [
+   {
+    "scroll": "#st-a .step[data-i='0']+0.5",
+    "dy": -565
+   },
+   {
+    "wait": 8000
+   },
+   {
+    "scroll": "#st-a .step[data-i='0']+0.9",
+    "dy": -565
+   },
+   {
+    "wait": 1200
+   }
+  ],
+  "act": [
+   {
+    "wait": 100
+   },
+   {
+    "scroll": "#st-a .step[data-i='1']+0.5",
+    "dy": -565,
+    "dur": 900
+   },
+   {
+    "wait": 3600
+   }
+  ]
+ },
+ {
+  "name": "eci-orange-to-navy-sq",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1080,
+  "vh": 1130,
+  "css": "body *{visibility:hidden!important}canvas{visibility:visible!important}",
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) { const P = C.prototype, mt = P.measureText, fr = P.fillRect; P.fillText = P.strokeText = function () { this.__m = 0; }; P.measureText = function () { this.__m = 1; return mt.apply(this, arguments); }; P.fillRect = function (x, y, w, h) { if (this.__m && Math.abs(h) <= 40) { this.__m = 0; return; } return fr.apply(this, arguments); }; }",
+  "clip": [
+   0,
+   50,
+   1080,
+   1080
+  ],
+  "pre": [
+   {
+    "scroll": "#st-a .step[data-i='3']+0.5",
+    "dy": -565
+   },
+   {
+    "wait": 8000
+   },
+   {
+    "scroll": "#st-a .step[data-i='3']+0.9",
+    "dy": -565
+   },
+   {
+    "wait": 1200
+   }
+  ],
+  "act": [
+   {
+    "wait": 100
+   },
+   {
+    "scroll": "#st-a .step[data-i='4']+0.5",
+    "dy": -565,
+    "dur": 900
+   },
+   {
+    "wait": 2400
+   }
+  ]
+ },
+ {
+  "name": "eci-india-to-bihar-3d-45",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1080,
+  "vh": 1400,
+  "css": "body *{visibility:hidden!important}canvas{visibility:visible!important}",
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) { const P = C.prototype, mt = P.measureText, fr = P.fillRect; P.fillText = P.strokeText = function () { this.__m = 0; }; P.measureText = function () { this.__m = 1; return mt.apply(this, arguments); }; P.fillRect = function (x, y, w, h) { if (this.__m && Math.abs(h) <= 40) { this.__m = 0; return; } return fr.apply(this, arguments); }; }",
+  "clip": [
+   0,
+   50,
+   1080,
+   1350
+  ],
+  "pre": [
+   {
+    "scroll": "#st-a .step[data-i='0']+0.5",
+    "dy": -700
+   },
+   {
+    "wait": 8000
+   },
+   {
+    "scroll": "#st-a .step[data-i='0']+0.9",
+    "dy": -700
+   },
+   {
+    "wait": 1200
+   }
+  ],
+  "act": [
+   {
+    "wait": 100
+   },
+   {
+    "scroll": "#st-a .step[data-i='1']+0.5",
+    "dy": -700,
+    "dur": 900
+   },
+   {
+    "wait": 3600
+   }
+  ]
+ },
+ {
+  "name": "eci-orange-to-navy-45",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1080,
+  "vh": 1400,
+  "css": "body *{visibility:hidden!important}canvas{visibility:visible!important}",
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) { const P = C.prototype, mt = P.measureText, fr = P.fillRect; P.fillText = P.strokeText = function () { this.__m = 0; }; P.measureText = function () { this.__m = 1; return mt.apply(this, arguments); }; P.fillRect = function (x, y, w, h) { if (this.__m && Math.abs(h) <= 40) { this.__m = 0; return; } return fr.apply(this, arguments); }; }",
+  "clip": [
+   0,
+   50,
+   1080,
+   1350
+  ],
+  "pre": [
+   {
+    "scroll": "#st-a .step[data-i='3']+0.5",
+    "dy": -700
+   },
+   {
+    "wait": 8000
+   },
+   {
+    "scroll": "#st-a .step[data-i='3']+0.9",
+    "dy": -700
+   },
+   {
+    "wait": 1200
+   }
+  ],
+  "act": [
+   {
+    "wait": 100
+   },
+   {
+    "scroll": "#st-a .step[data-i='4']+0.5",
+    "dy": -700,
+    "dur": 900
+   },
+   {
+    "wait": 2400
+   }
+  ]
+ },
+ {
+  "name": "eci-bihar-bars-loop-45",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1080,
+  "vh": 1400,
+  "css": "body *{visibility:hidden!important}canvas{visibility:visible!important}",
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) { const P = C.prototype, mt = P.measureText, fr = P.fillRect; P.fillText = P.strokeText = function () { this.__m = 0; }; P.measureText = function () { this.__m = 1; return mt.apply(this, arguments); }; P.fillRect = function (x, y, w, h) { if (this.__m && Math.abs(h) <= 40) { this.__m = 0; return; } return fr.apply(this, arguments); }; }",
+  "clip": [
+   0,
+   230,
+   780,
+   975
+  ],
+  "w": 780,
+  "pre": [
+   {
+    "scroll": "#st-a .step[data-i='1']+0.3",
+    "dy": -700
+   },
+   {
+    "wait": 8000
+   },
+   {
+    "scroll": "#st-a .step[data-i='1']",
+    "dy": -560
+   },
+   {
+    "wait": 2500
+   }
+  ],
+  "act": [
+   {
+    "wait": 200
+   },
+   {
+    "scroll": "#st-a .step[data-i='1']",
+    "dy": 196,
+    "dur": 2500
+   },
+   {
+    "wait": 1000
+   }
+  ],
+  "pingpong": true
+ },
+ {
+  "name": "eci-lucknow-3d-45",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1080,
+  "vh": 1400,
+  "css": "body *{visibility:hidden!important}canvas{visibility:visible!important}",
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) { const P = C.prototype, mt = P.measureText, fr = P.fillRect; P.fillText = P.strokeText = function () { this.__m = 0; }; P.measureText = function () { this.__m = 1; return mt.apply(this, arguments); }; P.fillRect = function (x, y, w, h) { if (this.__m && Math.abs(h) <= 40) { this.__m = 0; return; } return fr.apply(this, arguments); }; }",
+  "clip": "#lko-cv",
+  "pre": [
+   {
+    "scroll": ".lko-pin",
+    "dy": 64
+   },
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "wait": 100
+   },
+   {
+    "scroll": ".lko-pin",
+    "dy": 936,
+    "dur": 2600
+   },
+   {
+    "wait": 1200
+   }
+  ]
+ },
+ {
+  "name": "eci-india-to-bihar-3d-phone",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 430,
+  "vh": 932,
+  "mobile": true,
+  "w": 860,
+  "css": "body *{visibility:hidden!important}canvas{visibility:visible!important}",
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) { const P = C.prototype, mt = P.measureText, fr = P.fillRect; P.fillText = P.strokeText = function () { this.__m = 0; }; P.measureText = function () { this.__m = 1; return mt.apply(this, arguments); }; P.fillRect = function (x, y, w, h) { if (this.__m && Math.abs(h) <= 40) { this.__m = 0; return; } return fr.apply(this, arguments); }; }",
+  "clip": [
+   0,
+   160,
+   430,
+   560
+  ],
+  "pre": [
+   {
+    "scroll": "#st-a .step[data-i='0']+0.5",
+    "dy": -466
+   },
+   {
+    "wait": 8000
+   },
+   {
+    "scroll": "#st-a .step[data-i='0']+0.9",
+    "dy": -466
+   },
+   {
+    "wait": 1200
+   }
+  ],
+  "act": [
+   {
+    "wait": 100
+   },
+   {
+    "scroll": "#st-a .step[data-i='1']+0.5",
+    "dy": -466,
+    "dur": 900
+   },
+   {
+    "wait": 3600
+   }
+  ]
+ },
+ {
+  "name": "eci-orange-to-navy-phone",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 430,
+  "vh": 932,
+  "mobile": true,
+  "w": 860,
+  "css": "body *{visibility:hidden!important}canvas{visibility:visible!important}",
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) { const P = C.prototype, mt = P.measureText, fr = P.fillRect; P.fillText = P.strokeText = function () { this.__m = 0; }; P.measureText = function () { this.__m = 1; return mt.apply(this, arguments); }; P.fillRect = function (x, y, w, h) { if (this.__m && Math.abs(h) <= 40) { this.__m = 0; return; } return fr.apply(this, arguments); }; }",
+  "clip": [
+   0,
+   160,
+   430,
+   560
+  ],
+  "pre": [
+   {
+    "scroll": "#st-a .step[data-i='3']+0.5",
+    "dy": -466
+   },
+   {
+    "wait": 8000
+   },
+   {
+    "scroll": "#st-a .step[data-i='3']+0.9",
+    "dy": -466
+   },
+   {
+    "wait": 1200
+   }
+  ],
+  "act": [
+   {
+    "wait": 100
+   },
+   {
+    "scroll": "#st-a .step[data-i='4']+0.5",
+    "dy": -466,
+    "dur": 900
+   },
+   {
+    "wait": 2400
+   }
+  ]
+ },
+ {
+  "name": "eci-bihar-bars-loop-phone",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 430,
+  "vh": 932,
+  "mobile": true,
+  "w": 860,
+  "css": "body *{visibility:hidden!important}canvas{visibility:visible!important}",
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) { const P = C.prototype, mt = P.measureText, fr = P.fillRect; P.fillText = P.strokeText = function () { this.__m = 0; }; P.measureText = function () { this.__m = 1; return mt.apply(this, arguments); }; P.fillRect = function (x, y, w, h) { if (this.__m && Math.abs(h) <= 40) { this.__m = 0; return; } return fr.apply(this, arguments); }; }",
+  "clip": [
+   0,
+   160,
+   430,
+   560
+  ],
+  "pre": [
+   {
+    "scroll": "#st-a .step[data-i='1']+0.3",
+    "dy": -466
+   },
+   {
+    "wait": 8000
+   },
+   {
+    "scroll": "#st-a .step[data-i='1']",
+    "dy": -457
+   },
+   {
+    "wait": 2500
+   }
+  ],
+  "act": [
+   {
+    "wait": 200
+   },
+   {
+    "scroll": "#st-a .step[data-i='1']",
+    "dy": -168,
+    "dur": 2500
+   },
+   {
+    "wait": 1000
+   }
+  ],
+  "pingpong": true
+ },
+ {
+  "name": "eci-lucknow-3d-phone",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 430,
+  "vh": 932,
+  "mobile": true,
+  "w": 860,
+  "css": "body *{visibility:hidden!important}canvas{visibility:visible!important}",
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) { const P = C.prototype, mt = P.measureText, fr = P.fillRect; P.fillText = P.strokeText = function () { this.__m = 0; }; P.measureText = function () { this.__m = 1; return mt.apply(this, arguments); }; P.fillRect = function (x, y, w, h) { if (this.__m && Math.abs(h) <= 40) { this.__m = 0; return; } return fr.apply(this, arguments); }; }",
+  "clip": "#lko-cv",
+  "pre": [
+   {
+    "scroll": ".lko-pin",
+    "dy": 0
+   },
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "wait": 100
+   },
+   {
+    "scroll": ".lko-pin",
+    "dy": 417,
+    "dur": 2600
+   },
+   {
+    "wait": 1200
+   }
+  ]
+ },
+ {
+  "name": "eci-hex-fly-phone",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 430,
+  "vh": 932,
+  "mobile": true,
+  "w": 860,
+  "css": "body *{visibility:hidden!important}canvas{visibility:visible!important}",
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) { const P = C.prototype, mt = P.measureText, fr = P.fillRect; P.fillText = P.strokeText = function () { this.__m = 0; }; P.measureText = function () { this.__m = 1; return mt.apply(this, arguments); }; P.fillRect = function (x, y, w, h) { if (this.__m && Math.abs(h) <= 40) { this.__m = 0; return; } return fr.apply(this, arguments); }; }",
+  "clip": [
+   0,
+   80,
+   430,
+   600
+  ],
+  "pingpong": true,
+  "pre": [
+   {
+    "scroll": "#st-v .step[data-i='0']+0.5",
+    "dy": -466
+   },
+   {
+    "wait": 8000
+   },
+   {
+    "scroll": "#st-v .step[data-i='0']+0.9",
+    "dy": -466
+   },
+   {
+    "wait": 1200
+   }
+  ],
+  "act": [
+   {
+    "wait": 100
+   },
+   {
+    "scroll": "#st-v .step[data-i='1']+0.5",
+    "dy": -466,
+    "dur": 900
+   },
+   {
+    "wait": 1000
+   }
+  ]
+ },
+ {
+  "name": "eci-hero-paper-night-phone",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 430,
+  "vh": 932,
+  "mobile": true,
+  "w": 860,
+  "css": "body *{visibility:hidden!important}canvas{visibility:visible!important}",
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) { const P = C.prototype, mt = P.measureText, fr = P.fillRect; P.fillText = P.strokeText = function () { this.__m = 0; }; P.measureText = function () { this.__m = 1; return mt.apply(this, arguments); }; P.fillRect = function (x, y, w, h) { if (this.__m && Math.abs(h) <= 40) { this.__m = 0; return; } return fr.apply(this, arguments); }; }",
+  "clip": "#hero-cv",
+  "pre": [
+   {
+    "scroll": "#hero-cv",
+    "dy": -260
+   },
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "wait": 300
+   },
+   {
+    "eval": "document.querySelector(\".mode button[data-mode='night']\").click()"
+   },
+   {
+    "wait": 2200
+   },
+   {
+    "eval": "document.querySelector(\".mode button[data-mode='paper']\").click()"
+   },
+   {
+    "wait": 1800
+   }
+  ]
+ }
+]

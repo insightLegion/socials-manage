@@ -1,0 +1,2011 @@
+[
+ {
+  "name": "up-s1-mapdraw-169",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1200,
+  "vh": 675,
+  "note": "Basics sheet slides away; the UP constituency map traces its outline, then fills grey beside the 2024 roll count (X, LinkedIn)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "wait": 3200
+   },
+   {
+    "scroll": "#basics"
+   },
+   {
+    "wait": 3800
+   }
+  ],
+  "act": [
+   {
+    "eval": "dispatchEvent(new Event('s1d-boot-done'))"
+   },
+   {
+    "scroll": "#s1",
+    "dur": 1600
+   },
+   {
+    "wait": 2400
+   }
+  ]
+ },
+ {
+  "name": "up-s1-mapdraw-11",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1080,
+  "vh": 1080,
+  "note": "Basics sheet slides away; the UP constituency map traces its outline, then fills grey beside the 2024 roll count (Instagram feed, LinkedIn, X)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "wait": 3200
+   },
+   {
+    "scroll": "#basics"
+   },
+   {
+    "wait": 3800
+   }
+  ],
+  "act": [
+   {
+    "eval": "dispatchEvent(new Event('s1d-boot-done'))"
+   },
+   {
+    "scroll": "#s1",
+    "dur": 1600
+   },
+   {
+    "wait": 2400
+   }
+  ]
+ },
+ {
+  "name": "up-s1-mapdraw-45",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1080,
+  "vh": 1350,
+  "note": "Basics sheet slides away; the UP constituency map traces its outline, then fills grey beside the 2024 roll count (Instagram feed, Facebook)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "wait": 3200
+   },
+   {
+    "scroll": "#basics"
+   },
+   {
+    "wait": 3800
+   }
+  ],
+  "act": [
+   {
+    "eval": "dispatchEvent(new Event('s1d-boot-done'))"
+   },
+   {
+    "scroll": "#s1",
+    "dur": 1600
+   },
+   {
+    "wait": 2400
+   }
+  ]
+ },
+ {
+  "name": "up-s1-mapdraw-phone",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 430,
+  "vh": 932,
+  "scale": 2,
+  "mobile": true,
+  "w": 860,
+  "note": "Basics sheet slides away; the UP constituency map traces its outline, then fills grey beside the 2024 roll count (Instagram Stories, WhatsApp Status)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "wait": 3200
+   },
+   {
+    "scroll": "#basics"
+   },
+   {
+    "wait": 3800
+   }
+  ],
+  "act": [
+   {
+    "eval": "dispatchEvent(new Event('s1d-boot-done'))"
+   },
+   {
+    "scroll": "#s1",
+    "dur": 1600
+   },
+   {
+    "wait": 2400
+   }
+  ]
+ },
+ {
+  "name": "up-s1-mapslide-169",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1200,
+  "vh": 675,
+  "note": "The finished map slides in under the basics sheet and turns grey, constituency by constituency (X, LinkedIn)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "wait": 3200
+   },
+   {
+    "scroll": "#basics"
+   },
+   {
+    "wait": 3800
+   }
+  ],
+  "act": [
+   {
+    "scroll": "#s1",
+    "dur": 1600
+   },
+   {
+    "wait": 2400
+   }
+  ]
+ },
+ {
+  "name": "up-s1-mapdraw-slow-169",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1200,
+  "vh": 675,
+  "note": "Slow version of the map draw-in: outline traces, grey fill wave, 2024 roll panel fades in (X, LinkedIn)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "wait": 3200
+   },
+   {
+    "scroll": "#basics"
+   },
+   {
+    "wait": 3800
+   }
+  ],
+  "act": [
+   {
+    "eval": "dispatchEvent(new Event('s1d-boot-done'))"
+   },
+   {
+    "scroll": "#s1",
+    "dur": 3200
+   },
+   {
+    "wait": 2400
+   }
+  ]
+ },
+ {
+  "name": "up-s1-mapdraw-maponly-11",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1920,
+  "vh": 1080,
+  "note": "Map-only close-up of the draw-in, no text panel (Instagram feed, LinkedIn, X)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "wait": 3200
+   },
+   {
+    "scroll": "#basics"
+   },
+   {
+    "wait": 3800
+   },
+   {
+    "eval": "document.querySelectorAll('#basics > *').forEach(e=>e.style.visibility='hidden')"
+   },
+   {
+    "wait": 400
+   }
+  ],
+  "act": [
+   {
+    "eval": "dispatchEvent(new Event('s1d-boot-done'))"
+   },
+   {
+    "scroll": "#s1",
+    "dur": 1600
+   },
+   {
+    "wait": 2400
+   }
+  ],
+  "clip": [
+   242,
+   60,
+   960,
+   960
+  ],
+  "w": 960
+ },
+ {
+  "name": "up-s1-mapdraw-maponly-pp-11",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1920,
+  "vh": 1080,
+  "note": "Map-only draw-in as a forward-and-back loop (Instagram feed, LinkedIn, X)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "wait": 3200
+   },
+   {
+    "scroll": "#basics"
+   },
+   {
+    "wait": 3800
+   },
+   {
+    "eval": "document.querySelectorAll('#basics > *').forEach(e=>e.style.visibility='hidden')"
+   },
+   {
+    "wait": 400
+   }
+  ],
+  "act": [
+   {
+    "eval": "dispatchEvent(new Event('s1d-boot-done'))"
+   },
+   {
+    "scroll": "#s1",
+    "dur": 1400
+   },
+   {
+    "wait": 2400
+   }
+  ],
+  "clip": [
+   242,
+   60,
+   960,
+   960
+  ],
+  "pingpong": true,
+  "w": 960
+ },
+ {
+  "name": "up-s1-mapdraw-maponly-phone",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 430,
+  "vh": 932,
+  "scale": 1,
+  "mobile": true,
+  "w": 860,
+  "note": "Map-only draw-in, phone render (Instagram Stories, WhatsApp Status)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "wait": 3200
+   },
+   {
+    "scroll": "#basics"
+   },
+   {
+    "wait": 3800
+   },
+   {
+    "eval": "document.querySelectorAll('#basics > *').forEach(e=>e.style.visibility='hidden')"
+   },
+   {
+    "wait": 400
+   }
+  ],
+  "act": [
+   {
+    "eval": "dispatchEvent(new Event('s1d-boot-done'))"
+   },
+   {
+    "scroll": "#s1",
+    "dur": 1600
+   },
+   {
+    "wait": 2400
+   }
+  ],
+  "clip": [
+   0,
+   48,
+   430,
+   400
+  ]
+ },
+ {
+  "name": "up-s0-boot-169",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1200,
+  "vh": 675,
+  "note": "Page load: the s1d logo assembles, the cover lifts and the map outline draws itself (X, LinkedIn)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "wait": 500
+   }
+  ],
+  "act": [
+   {
+    "eval": "(()=>{const b=document.getElementById('boot');b.classList.remove('hide','out');b.querySelectorAll('.o,.gr,.c').forEach(e=>e.style.opacity=0);setTimeout(()=>location.reload(),60)})()"
+   },
+   {
+    "wait": 6500
+   }
+  ],
+  "max_mb": 10
+ },
+ {
+  "name": "up-s0-boot-45",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1080,
+  "vh": 1350,
+  "note": "Page load: the s1d logo assembles, the cover lifts and the map outline draws itself (Instagram feed, Facebook)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "wait": 500
+   }
+  ],
+  "act": [
+   {
+    "eval": "(()=>{const b=document.getElementById('boot');b.classList.remove('hide','out');b.querySelectorAll('.o,.gr,.c').forEach(e=>e.style.opacity=0);setTimeout(()=>location.reload(),60)})()"
+   },
+   {
+    "wait": 6500
+   }
+  ],
+  "max_mb": 10
+ },
+ {
+  "name": "up-s0-boot-phone",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 430,
+  "vh": 932,
+  "scale": 2,
+  "mobile": true,
+  "w": 860,
+  "note": "Page load: the s1d logo assembles, the cover lifts and the map outline draws itself (Instagram Stories, WhatsApp Status)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "wait": 500
+   }
+  ],
+  "act": [
+   {
+    "eval": "(()=>{const b=document.getElementById('boot');b.classList.remove('hide','out');b.querySelectorAll('.o,.gr,.c').forEach(e=>e.style.opacity=0);setTimeout(()=>location.reload(),60)})()"
+   },
+   {
+    "wait": 6500
+   }
+  ],
+  "max_mb": 10
+ },
+ {
+  "name": "up-s0-logo-clip-11",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1080,
+  "vh": 1080,
+  "note": "Close-up of the s1d logo assembling: chakra spins, saffron and green halves lock in (loop) (Instagram feed, LinkedIn, X)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "wait": 3000
+   },
+   {
+    "eval": "(()=>{const st=document.createElement('style');st.textContent='.boot-logo{width:600px!important}';document.head.append(st);const b=document.getElementById('boot');b.classList.remove('hide','out');b.querySelectorAll('.o,.gr,.c').forEach(e=>e.style.opacity=0)})()"
+   },
+   {
+    "wait": 300
+   }
+  ],
+  "act": [
+   {
+    "eval": "document.querySelector('header.mast nav a.dl').click()"
+   },
+   {
+    "wait": 1750
+   }
+  ],
+  "clip": [
+   220,
+   220,
+   640,
+   640
+  ],
+  "pingpong": true,
+  "tail": 0,
+  "w": 640
+ },
+ {
+  "name": "up-s0-mapdraw-11",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1080,
+  "vh": 1080,
+  "note": "Cover: the 403-constituency outline traces north to south, then the reading highlights start (Instagram feed, LinkedIn, X)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "wait": 3500
+   }
+  ],
+  "act": [
+   {
+    "eval": "dispatchEvent(new Event('s1d-boot-done'))"
+   },
+   {
+    "wait": 4200
+   }
+  ]
+ },
+ {
+  "name": "up-basics-lines-169",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1200,
+  "vh": 675,
+  "note": "Cover gives way to 'Start here': four lines on democracy and the right to vote appear and highlight one by one (X, LinkedIn)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "wait": 3200
+   }
+  ],
+  "act": [
+   {
+    "scroll": "#basics",
+    "dur": 1000
+   },
+   {
+    "wait": 3600
+   }
+  ]
+ },
+ {
+  "name": "up-basics-lines-11",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1080,
+  "vh": 1080,
+  "note": "Cover gives way to 'Start here': four lines on democracy and the right to vote appear and highlight one by one (Instagram feed, LinkedIn, X)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "wait": 3200
+   }
+  ],
+  "act": [
+   {
+    "scroll": "#basics",
+    "dur": 1000
+   },
+   {
+    "wait": 3600
+   }
+  ]
+ },
+ {
+  "name": "up-basics-lines-45",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1080,
+  "vh": 1350,
+  "note": "Cover gives way to 'Start here': four lines on democracy and the right to vote appear and highlight one by one (Instagram feed, Facebook)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "wait": 3200
+   }
+  ],
+  "act": [
+   {
+    "scroll": "#basics",
+    "dur": 1000
+   },
+   {
+    "wait": 3600
+   }
+  ]
+ },
+ {
+  "name": "up-basics-lines-phone",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 430,
+  "vh": 932,
+  "scale": 2,
+  "mobile": true,
+  "w": 860,
+  "note": "Cover gives way to 'Start here': four lines on democracy and the right to vote appear and highlight one by one (Instagram Stories, WhatsApp Status)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "wait": 3200
+   }
+  ],
+  "act": [
+   {
+    "scroll": "#basics",
+    "dur": 1000
+   },
+   {
+    "wait": 3600
+   }
+  ]
+ },
+ {
+  "name": "up-basics-marks-clip-169",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1440,
+  "vh": 810,
+  "note": "Close-up of the four basics lines and their highlighter marks (X, LinkedIn)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "scroll": "#basics"
+   },
+   {
+    "wait": 4000
+   },
+   {
+    "eval": "document.querySelector('#basics').classList.remove('on','seen')"
+   },
+   {
+    "wait": 1300
+   }
+  ],
+  "act": [
+   {
+    "eval": "document.querySelector('#basics').classList.add('on')"
+   },
+   {
+    "wait": 3300
+   }
+  ],
+  "clip": [
+   8,
+   190,
+   795,
+   530
+  ],
+  "w": 794
+ },
+ {
+  "name": "up-s1-s2-part-169",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1200,
+  "vh": 675,
+  "note": "Map zooms to Lucknow Central and one roll part (one PDF) opens (X, LinkedIn)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "scroll": "#s1"
+   },
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "scroll": "#s2",
+    "dur": 1200
+   },
+   {
+    "wait": 2800
+   }
+  ]
+ },
+ {
+  "name": "up-s2-s3-sirdraft-169",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1200,
+  "vh": 675,
+  "note": "From one part back to the state: the map turns red for the SIR draft and the count drops to 12,28,31,737 (X, LinkedIn)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "scroll": "#s1"
+   },
+   {
+    "wait": 3500
+   },
+   {
+    "scroll": "#s2"
+   },
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "scroll": "#s3",
+    "dur": 1200
+   },
+   {
+    "wait": 2800
+   }
+  ]
+ },
+ {
+  "name": "up-s3-s4-sirfinal-169",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1200,
+  "vh": 675,
+  "note": "SIR draft to SIR final: a scan line sweeps west to east and the map turns blue (X, LinkedIn)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "scroll": "#s3"
+   },
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "scroll": "#s4",
+    "dur": 1200
+   },
+   {
+    "wait": 2800
+   }
+  ]
+ },
+ {
+  "name": "up-s4-s5-roll2027-169",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1200,
+  "vh": 675,
+  "note": "SIR final to the 2027 draft roll: the change map redraws and the count rises (X, LinkedIn)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "scroll": "#s4"
+   },
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "scroll": "#s5",
+    "dur": 1200
+   },
+   {
+    "wait": 2800
+   }
+  ]
+ },
+ {
+  "name": "up-s5-s6-files-169",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1200,
+  "vh": 675,
+  "note": "The map breaks into 403 tiles: four grids of the 1,612 files (X, LinkedIn)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "scroll": "#s5"
+   },
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "scroll": "#s6",
+    "dur": 1200
+   },
+   {
+    "wait": 3000
+   }
+  ]
+ },
+ {
+  "name": "up-s1-s2-part-11",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1080,
+  "vh": 1080,
+  "note": "Map zooms to Lucknow Central and one roll part (one PDF) opens (Instagram feed, LinkedIn, X)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "scroll": "#s1"
+   },
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "scroll": "#s2",
+    "dur": 1200
+   },
+   {
+    "wait": 2800
+   }
+  ]
+ },
+ {
+  "name": "up-s2-s3-sirdraft-11",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1080,
+  "vh": 1080,
+  "note": "From one part back to the state: the map turns red for the SIR draft and the count drops to 12,28,31,737 (Instagram feed, LinkedIn, X)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "scroll": "#s1"
+   },
+   {
+    "wait": 3500
+   },
+   {
+    "scroll": "#s2"
+   },
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "scroll": "#s3",
+    "dur": 1200
+   },
+   {
+    "wait": 2800
+   }
+  ]
+ },
+ {
+  "name": "up-s3-s4-sirfinal-11",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1080,
+  "vh": 1080,
+  "note": "SIR draft to SIR final: a scan line sweeps west to east and the map turns blue (Instagram feed, LinkedIn, X)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "scroll": "#s3"
+   },
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "scroll": "#s4",
+    "dur": 1200
+   },
+   {
+    "wait": 2800
+   }
+  ]
+ },
+ {
+  "name": "up-s5-s6-files-11",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1080,
+  "vh": 1080,
+  "note": "The map breaks into 403 tiles: four grids of the 1,612 files (Instagram feed, LinkedIn, X)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "scroll": "#s5"
+   },
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "scroll": "#s6",
+    "dur": 1200
+   },
+   {
+    "wait": 3000
+   }
+  ]
+ },
+ {
+  "name": "up-s2-s3-sirdraft-45",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1080,
+  "vh": 1350,
+  "note": "From one part back to the state: the map turns red for the SIR draft and the count drops to 12,28,31,737 (Instagram feed, Facebook)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "scroll": "#s1"
+   },
+   {
+    "wait": 3500
+   },
+   {
+    "scroll": "#s2"
+   },
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "scroll": "#s3",
+    "dur": 1200
+   },
+   {
+    "wait": 2800
+   }
+  ]
+ },
+ {
+  "name": "up-s3-s4-sirfinal-45",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1080,
+  "vh": 1350,
+  "note": "SIR draft to SIR final: a scan line sweeps west to east and the map turns blue (Instagram feed, Facebook)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "scroll": "#s3"
+   },
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "scroll": "#s4",
+    "dur": 1200
+   },
+   {
+    "wait": 2800
+   }
+  ]
+ },
+ {
+  "name": "up-s4-s5-roll2027-45",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1080,
+  "vh": 1350,
+  "note": "SIR final to the 2027 draft roll: the change map redraws and the count rises (Instagram feed, Facebook)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "scroll": "#s4"
+   },
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "scroll": "#s5",
+    "dur": 1200
+   },
+   {
+    "wait": 2800
+   }
+  ]
+ },
+ {
+  "name": "up-s5-s6-files-45",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1080,
+  "vh": 1350,
+  "note": "The map breaks into 403 tiles: four grids of the 1,612 files (Instagram feed, Facebook)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "scroll": "#s5"
+   },
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "scroll": "#s6",
+    "dur": 1200
+   },
+   {
+    "wait": 3000
+   }
+  ]
+ },
+ {
+  "name": "up-s1-s2-part-phone",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 430,
+  "vh": 932,
+  "scale": 2,
+  "mobile": true,
+  "w": 860,
+  "note": "Map zooms to Lucknow Central and one roll part (one PDF) opens (Instagram Stories, WhatsApp Status)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "scroll": "#s1"
+   },
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "scroll": "#s2",
+    "dur": 1200
+   },
+   {
+    "wait": 2800
+   }
+  ]
+ },
+ {
+  "name": "up-s2-s3-sirdraft-phone",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 430,
+  "vh": 932,
+  "scale": 2,
+  "mobile": true,
+  "w": 860,
+  "note": "From one part back to the state: the map turns red for the SIR draft and the count drops to 12,28,31,737 (Instagram Stories, WhatsApp Status)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "scroll": "#s1"
+   },
+   {
+    "wait": 3500
+   },
+   {
+    "scroll": "#s2"
+   },
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "scroll": "#s3",
+    "dur": 1200
+   },
+   {
+    "wait": 2800
+   }
+  ]
+ },
+ {
+  "name": "up-s3-s4-sirfinal-phone",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 430,
+  "vh": 932,
+  "scale": 2,
+  "mobile": true,
+  "w": 860,
+  "note": "SIR draft to SIR final: a scan line sweeps west to east and the map turns blue (Instagram Stories, WhatsApp Status)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "scroll": "#s3"
+   },
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "scroll": "#s4",
+    "dur": 1200
+   },
+   {
+    "wait": 2800
+   }
+  ]
+ },
+ {
+  "name": "up-s5-s6-files-phone",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 430,
+  "vh": 932,
+  "scale": 2,
+  "mobile": true,
+  "w": 860,
+  "note": "The map breaks into 403 tiles: four grids of the 1,612 files (Instagram Stories, WhatsApp Status)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "scroll": "#s5"
+   },
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "scroll": "#s6",
+    "dur": 1200
+   },
+   {
+    "wait": 3000
+   }
+  ]
+ },
+ {
+  "name": "up-s3-countup-clip-169",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1920,
+  "vh": 1080,
+  "note": "Close-up of the roll count ticking down from 15,36,26,796 to the SIR draft's 12,28,31,737 (X, LinkedIn)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "scroll": "#s1"
+   },
+   {
+    "wait": 3500
+   },
+   {
+    "scroll": "#s2"
+   },
+   {
+    "wait": 3000
+   },
+   {
+    "eval": "document.querySelector('#s2 .col').style.visibility='hidden'"
+   },
+   {
+    "wait": 400
+   }
+  ],
+  "act": [
+   {
+    "scroll": "#s3",
+    "dur": 1000
+   },
+   {
+    "wait": 2800
+   }
+  ],
+  "clip": [
+   1450,
+   512,
+   466,
+   236
+  ],
+  "w": 932
+ },
+ {
+  "name": "up-s4-countup-clip-169",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1920,
+  "vh": 1080,
+  "note": "Close-up of the count, change bar and legend moving from SIR draft to SIR final (X, LinkedIn)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "scroll": "#s3"
+   },
+   {
+    "wait": 4000
+   },
+   {
+    "eval": "document.querySelectorAll('#s3 .when, #s3 h3, #s3 .col > p').forEach(e=>e.style.visibility='hidden')"
+   },
+   {
+    "wait": 400
+   }
+  ],
+  "act": [
+   {
+    "scroll": "#s4",
+    "dur": 1000
+   },
+   {
+    "wait": 2800
+   }
+  ],
+  "clip": [
+   1450,
+   484,
+   466,
+   286
+  ],
+  "w": 932
+ },
+ {
+  "name": "up-s3-s4-scan-maponly-pp-11",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1920,
+  "vh": 1080,
+  "note": "Map-only loop: red SIR draft map to blue SIR final and back, with the scan line (Instagram feed, LinkedIn, X)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "scroll": "#s3"
+   },
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "scroll": "#s4",
+    "dur": 1000
+   },
+   {
+    "wait": 2400
+   }
+  ],
+  "clip": [
+   242,
+   60,
+   960,
+   960
+  ],
+  "pingpong": true,
+  "w": 960
+ },
+ {
+  "name": "up-s1-hover-tour-169",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1200,
+  "vh": 675,
+  "note": "Cursor crosses the 2024 map; the tooltip shows each constituency's four roll counts (loop) (X, LinkedIn)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "scroll": "#s1"
+   },
+   {
+    "wait": 3800
+   }
+  ],
+  "act": [
+   {
+    "move": [
+     [
+      299,
+      291
+     ],
+     [
+      401,
+      331
+     ],
+     [
+      499,
+      361
+     ],
+     [
+      576,
+      401
+     ]
+    ],
+    "dur": 3000
+   }
+  ],
+  "pingpong": true
+ },
+ {
+  "name": "up-s3-hover-tour-11",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1080,
+  "vh": 1080,
+  "note": "Cursor tours the red SIR draft map; tooltips per constituency (loop) (Instagram feed, LinkedIn, X)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "scroll": "#s3"
+   },
+   {
+    "wait": 4200
+   }
+  ],
+  "act": [
+   {
+    "move": [
+     [
+      82,
+      285
+     ],
+     [
+      114,
+      411
+     ],
+     [
+      234,
+      485
+     ],
+     [
+      361,
+      534
+     ],
+     [
+      481,
+      571
+     ],
+     [
+      608,
+      645
+     ],
+     [
+      557,
+      719
+     ],
+     [
+      538,
+      799
+     ]
+    ],
+    "dur": 4000
+   }
+  ],
+  "pingpong": true
+ },
+ {
+  "name": "up-s4-hover-tour-45",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1080,
+  "vh": 1350,
+  "note": "Cursor tours the south and east of the SIR final map with tooltips (Instagram feed, Facebook)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "scroll": "#s4"
+   },
+   {
+    "wait": 4200
+   }
+  ],
+  "act": [
+   {
+    "move": [
+     [
+      165,
+      879
+     ],
+     [
+      196,
+      768
+     ],
+     [
+      323,
+      731
+     ],
+     [
+      450,
+      792
+     ],
+     [
+      557,
+      854
+     ]
+    ],
+    "dur": 4500
+   }
+  ]
+ },
+ {
+  "name": "up-s1-hover-tour-phone",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 430,
+  "vh": 932,
+  "scale": 2,
+  "mobile": true,
+  "w": 860,
+  "note": "Phone: pointer crosses the 2024 map with the tooltip (loop) (Instagram Stories, WhatsApp Status)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "scroll": "#s1"
+   },
+   {
+    "wait": 3800
+   }
+  ],
+  "act": [
+   {
+    "move": [
+     [
+      143,
+      217
+     ],
+     [
+      219,
+      247
+     ],
+     [
+      291,
+      269
+     ],
+     [
+      348,
+      299
+     ]
+    ],
+    "dur": 3000
+   }
+  ],
+  "pingpong": true
+ },
+ {
+  "name": "up-s6-files-hover-169",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1200,
+  "vh": 675,
+  "note": "Cursor runs over the four file grids; each tile shows its constituency's counts (X, LinkedIn)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "scroll": "#s6"
+   },
+   {
+    "wait": 4500
+   }
+  ],
+  "act": [
+   {
+    "move": [
+     [
+      40,
+      200
+     ],
+     [
+      360,
+      260
+     ],
+     [
+      440,
+      300
+     ],
+     [
+      750,
+      230
+     ],
+     [
+      740,
+      450
+     ],
+     [
+      440,
+      500
+     ],
+     [
+      300,
+      470
+     ],
+     [
+      40,
+      430
+     ]
+    ],
+    "dur": 5000
+   }
+  ]
+ },
+ {
+  "name": "up-s6-files-hover-45",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1080,
+  "vh": 1350,
+  "note": "Cursor runs over the 1,612-file grids with tooltips (Instagram feed, Facebook)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "scroll": "#s6"
+   },
+   {
+    "wait": 4500
+   }
+  ],
+  "act": [
+   {
+    "move": [
+     [
+      40,
+      560
+     ],
+     [
+      320,
+      610
+     ],
+     [
+      400,
+      650
+     ],
+     [
+      670,
+      580
+     ],
+     [
+      670,
+      780
+     ],
+     [
+      400,
+      830
+     ],
+     [
+      40,
+      780
+     ]
+    ],
+    "dur": 4500
+   }
+  ]
+ },
+ {
+  "name": "up-rail-click-169",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1200,
+  "vh": 675,
+  "note": "Timeline clicks: 2024 to SIR draft to SIR final; the map recolours at each stop (X, LinkedIn)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "scroll": "#s1"
+   },
+   {
+    "wait": 3800
+   }
+  ],
+  "act": [
+   {
+    "click": "#rail button[data-to='4']"
+   },
+   {
+    "wait": 3300
+   },
+   {
+    "click": "#rail button[data-to='5']"
+   },
+   {
+    "wait": 2800
+   }
+  ],
+  "max_mb": 10
+ },
+ {
+  "name": "up-rail-click-11",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1080,
+  "vh": 1080,
+  "note": "Timeline click from 2024 to the 2027 draft roll: the map runs through every roll (Instagram feed, LinkedIn, X)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "scroll": "#s1"
+   },
+   {
+    "wait": 3800
+   }
+  ],
+  "act": [
+   {
+    "click": "#rail button[data-to='6']"
+   },
+   {
+    "wait": 4500
+   }
+  ]
+ },
+ {
+  "name": "up-rail-back-45",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1080,
+  "vh": 1350,
+  "note": "Timeline click back from 2027 to 2024: the map rewinds through the rolls (Instagram feed, Facebook)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "scroll": "#s5"
+   },
+   {
+    "wait": 4500
+   }
+  ],
+  "act": [
+   {
+    "click": "#rail button[data-to='2']"
+   },
+   {
+    "wait": 4500
+   }
+  ]
+ },
+ {
+  "name": "up-rail-click-phone",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 430,
+  "vh": 932,
+  "scale": 2,
+  "mobile": true,
+  "w": 860,
+  "note": "Phone: timeline taps from SIR draft to SIR final to 2027 (Instagram Stories, WhatsApp Status)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "scroll": "#s3"
+   },
+   {
+    "wait": 4200
+   }
+  ],
+  "act": [
+   {
+    "click": "#rail button[data-to='5']"
+   },
+   {
+    "wait": 2800
+   },
+   {
+    "click": "#rail button[data-to='6']"
+   },
+   {
+    "wait": 2600
+   }
+  ],
+  "max_mb": 10
+ },
+ {
+  "name": "up-nav-files-169",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1200,
+  "vh": 675,
+  "note": "Menu click 'Files': the s1d logo spins in as a transition and opens the file table (X, LinkedIn)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "scroll": "#s1"
+   },
+   {
+    "wait": 3800
+   }
+  ],
+  "act": [
+   {
+    "click": "header.mast nav a[href='#files']"
+   },
+   {
+    "wait": 2800
+   }
+  ]
+ },
+ {
+  "name": "up-nav-method-45",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1080,
+  "vh": 1350,
+  "note": "Menu click 'Method': logo transition to how the rolls were read (Instagram feed, Facebook)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "scroll": "#s3"
+   },
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "click": "header.mast nav a[href='#method']"
+   },
+   {
+    "wait": 2800
+   }
+  ]
+ },
+ {
+  "name": "up-nav-download-phone",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 430,
+  "vh": 932,
+  "scale": 2,
+  "mobile": true,
+  "w": 860,
+  "note": "Phone: Download button, logo transition, back to the cover with the download list (Instagram Stories, WhatsApp Status)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "scroll": "#s4"
+   },
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "click": "header.mast nav a.dl"
+   },
+   {
+    "wait": 3000
+   }
+  ]
+ },
+ {
+  "name": "up-flythrough-slow-169",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1200,
+  "vh": 675,
+  "note": "Slow scroll through the whole story: cover, basics, 2024, one part, SIR draft, SIR final, 2027, files (X, LinkedIn)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "wait": 3500
+   }
+  ],
+  "act": [
+   {
+    "scroll": "#s6",
+    "dur": 8000
+   },
+   {
+    "wait": 1500
+   }
+  ],
+  "fps": 12,
+  "max_mb": 15
+ },
+ {
+  "name": "up-flythrough-fast-11",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1080,
+  "vh": 1080,
+  "note": "Fast scroll from the cover to the files grid (Instagram feed, LinkedIn, X)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "wait": 3500
+   }
+  ],
+  "act": [
+   {
+    "scroll": "#s6",
+    "dur": 3500
+   },
+   {
+    "wait": 1800
+   }
+  ]
+ },
+ {
+  "name": "up-s1-s5-rolls-45",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1080,
+  "vh": 1350,
+  "note": "Four rolls in one scroll: 2024, SIR draft, SIR final, 2027 draft (Instagram feed, Facebook)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "scroll": "#s1"
+   },
+   {
+    "wait": 3800
+   }
+  ],
+  "act": [
+   {
+    "scroll": "#s5",
+    "dur": 5000
+   },
+   {
+    "wait": 1800
+   }
+  ],
+  "max_mb": 12
+ },
+ {
+  "name": "up-flythrough-phone",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 430,
+  "vh": 932,
+  "scale": 2,
+  "mobile": true,
+  "w": 860,
+  "note": "Phone: scroll through the stops from the 2024 roll to the files (Instagram Stories, WhatsApp Status)",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "eval": "document.documentElement.style.scrollSnapType='none'"
+   },
+   {
+    "scroll": "#s1"
+   },
+   {
+    "wait": 3800
+   }
+  ],
+  "act": [
+   {
+    "scroll": "#s6",
+    "dur": 6000
+   },
+   {
+    "wait": 1200
+   }
+  ],
+  "fps": 12,
+  "max_mb": 15
+ }
+]

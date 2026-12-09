@@ -1,0 +1,925 @@
+[
+ {
+  "name": "up-mapdraw",
+  "url": "https://labs.s1d.me/up-eci",
+  "css": "body *{visibility:hidden!important}#map{visibility:visible!important}",
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) C.prototype.fillText = C.prototype.strokeText = function () {};",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "wait": 1500
+   },
+   {
+    "scroll": "#basics"
+   },
+   {
+    "wait": 3800
+   },
+   {
+    "eval": "dispatchEvent(new Event('s1d-boot-done'))"
+   },
+   {
+    "scroll": "#s1"
+   },
+   {
+    "wait": 200
+   }
+  ],
+  "act": [
+   {
+    "wait": 3200
+   }
+  ],
+  "vw": 1440,
+  "vh": 1080,
+  "clip": [
+   2,
+   54,
+   960,
+   960
+  ]
+ },
+ {
+  "name": "up-mapdraw-loop",
+  "url": "https://labs.s1d.me/up-eci",
+  "css": "body *{visibility:hidden!important}#map{visibility:visible!important}",
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) C.prototype.fillText = C.prototype.strokeText = function () {};",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "wait": 1500
+   },
+   {
+    "scroll": "#basics"
+   },
+   {
+    "wait": 3800
+   },
+   {
+    "eval": "dispatchEvent(new Event('s1d-boot-done'))"
+   },
+   {
+    "scroll": "#s1"
+   },
+   {
+    "wait": 450
+   }
+  ],
+  "act": [
+   {
+    "wait": 2400
+   }
+  ],
+  "vw": 1440,
+  "vh": 1080,
+  "clip": [
+   2,
+   54,
+   960,
+   960
+  ],
+  "pingpong": true
+ },
+ {
+  "name": "up-zoom-part",
+  "url": "https://labs.s1d.me/up-eci",
+  "css": "body *{visibility:hidden!important}#map{visibility:visible!important}",
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) C.prototype.fillText = C.prototype.strokeText = function () {};",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "wait": 1500
+   },
+   {
+    "scroll": "#s1"
+   },
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "wait": 200
+   },
+   {
+    "scroll": "#s2"
+   },
+   {
+    "wait": 3000
+   }
+  ],
+  "vw": 1440,
+  "vh": 1080,
+  "clip": [
+   2,
+   54,
+   960,
+   960
+  ]
+ },
+ {
+  "name": "up-grey-to-red",
+  "url": "https://labs.s1d.me/up-eci",
+  "css": "body *{visibility:hidden!important}#map{visibility:visible!important}",
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) C.prototype.fillText = C.prototype.strokeText = function () {};",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "wait": 1500
+   },
+   {
+    "scroll": "#s2"
+   },
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "wait": 200
+   },
+   {
+    "scroll": "#s3"
+   },
+   {
+    "wait": 3000
+   }
+  ],
+  "vw": 1440,
+  "vh": 1080,
+  "clip": [
+   2,
+   54,
+   960,
+   960
+  ]
+ },
+ {
+  "name": "up-red-to-blue-scan",
+  "url": "https://labs.s1d.me/up-eci",
+  "css": "body *{visibility:hidden!important}#map{visibility:visible!important}",
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) C.prototype.fillText = C.prototype.strokeText = function () {};",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "wait": 1500
+   },
+   {
+    "scroll": "#s3"
+   },
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "wait": 200
+   },
+   {
+    "scroll": "#s4"
+   },
+   {
+    "wait": 3000
+   }
+  ],
+  "vw": 1440,
+  "vh": 1080,
+  "clip": [
+   2,
+   54,
+   960,
+   960
+  ]
+ },
+ {
+  "name": "up-red-blue-loop",
+  "url": "https://labs.s1d.me/up-eci",
+  "css": "body *{visibility:hidden!important}#map{visibility:visible!important}",
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) C.prototype.fillText = C.prototype.strokeText = function () {};",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "wait": 1500
+   },
+   {
+    "scroll": "#s3"
+   },
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "wait": 200
+   },
+   {
+    "scroll": "#s4"
+   },
+   {
+    "wait": 2200
+   }
+  ],
+  "vw": 1440,
+  "vh": 1080,
+  "clip": [
+   2,
+   54,
+   960,
+   960
+  ],
+  "pingpong": true
+ },
+ {
+  "name": "up-blue-to-2027",
+  "url": "https://labs.s1d.me/up-eci",
+  "css": "body *{visibility:hidden!important}#map{visibility:visible!important}",
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) C.prototype.fillText = C.prototype.strokeText = function () {};",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "wait": 1500
+   },
+   {
+    "scroll": "#s4"
+   },
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "wait": 200
+   },
+   {
+    "scroll": "#s5"
+   },
+   {
+    "wait": 2600
+   }
+  ],
+  "vw": 1440,
+  "vh": 1080,
+  "clip": [
+   2,
+   54,
+   960,
+   960
+  ],
+  "pingpong": true
+ },
+ {
+  "name": "up-all-rolls",
+  "url": "https://labs.s1d.me/up-eci",
+  "css": "body *{visibility:hidden!important}#map{visibility:visible!important}",
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) C.prototype.fillText = C.prototype.strokeText = function () {};",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "wait": 1500
+   },
+   {
+    "scroll": "#s1"
+   },
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "wait": 200
+   },
+   {
+    "eval": "document.querySelector(\"#rail button[data-to='6']\").click()"
+   },
+   {
+    "wait": 4500
+   }
+  ],
+  "vw": 1440,
+  "vh": 1080,
+  "clip": [
+   2,
+   54,
+   960,
+   960
+  ],
+  "max_mb": 10
+ },
+ {
+  "name": "up-hover-outline",
+  "url": "https://labs.s1d.me/up-eci",
+  "css": "body *{visibility:hidden!important}#map{visibility:visible!important}",
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) C.prototype.fillText = C.prototype.strokeText = function () {};",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "wait": 1500
+   },
+   {
+    "scroll": "#s1"
+   },
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "move": [
+     [
+      813,
+      681
+     ],
+     [
+      1062,
+      816
+     ],
+     [
+      1469,
+      929
+     ],
+     [
+      1740,
+      1133
+     ],
+     [
+      1469,
+      1427
+     ],
+     [
+      1130,
+      1336
+     ],
+     [
+      836,
+      1268
+     ],
+     [
+      858,
+      1449
+     ]
+    ],
+    "dur": 1800
+   },
+   {
+    "wait": 300
+   }
+  ],
+  "vw": 2880,
+  "vh": 2160,
+  "clip": [
+   703,
+   502,
+   1080,
+   1080
+  ]
+ },
+ {
+  "name": "up-map-to-files",
+  "url": "https://labs.s1d.me/up-eci",
+  "css": "body *{visibility:hidden!important}#map{visibility:visible!important}",
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) C.prototype.fillText = C.prototype.strokeText = function () {};",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "wait": 1500
+   },
+   {
+    "scroll": "#s5"
+   },
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "wait": 200
+   },
+   {
+    "scroll": "#s6"
+   },
+   {
+    "wait": 3600
+   }
+  ],
+  "vw": 1440,
+  "vh": 1080,
+  "clip": [
+   2,
+   54,
+   960,
+   960
+  ]
+ },
+ {
+  "name": "up-mapdraw-169",
+  "url": "https://labs.s1d.me/up-eci",
+  "css": "body *{visibility:hidden!important}#map{visibility:visible!important}",
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) C.prototype.fillText = C.prototype.strokeText = function () {};",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "wait": 1500
+   },
+   {
+    "scroll": "#basics"
+   },
+   {
+    "wait": 3800
+   },
+   {
+    "eval": "dispatchEvent(new Event('s1d-boot-done'))"
+   },
+   {
+    "scroll": "#s1"
+   },
+   {
+    "wait": 200
+   }
+  ],
+  "act": [
+   {
+    "wait": 3200
+   }
+  ],
+  "vw": 2400,
+  "vh": 1080,
+  "clip": [
+   108,
+   54,
+   1707,
+   960
+  ]
+ },
+ {
+  "name": "up-red-to-blue-scan-169",
+  "url": "https://labs.s1d.me/up-eci",
+  "css": "body *{visibility:hidden!important}#map{visibility:visible!important}",
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) C.prototype.fillText = C.prototype.strokeText = function () {};",
+  "pre": [
+   {
+    "eval": "new Promise(r=>{const f=()=>document.getElementById('boot').classList.contains('hide')?r():setTimeout(f,100);f()})"
+   },
+   {
+    "wait": 1500
+   },
+   {
+    "scroll": "#s3"
+   },
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "wait": 200
+   },
+   {
+    "scroll": "#s4"
+   },
+   {
+    "wait": 3000
+   }
+  ],
+  "vw": 2400,
+  "vh": 1080,
+  "clip": [
+   108,
+   54,
+   1707,
+   960
+  ]
+ },
+ {
+  "name": "home-document-shatters",
+  "url": "https://labs.s1d.me/",
+  "css": "body *{visibility:hidden!important}#stage{visibility:visible!important}",
+  "pre": [
+   {
+    "wait": 1500
+   }
+  ],
+  "act": [
+   {
+    "wait": 350
+   },
+   {
+    "scroll": "#a1"
+   },
+   {
+    "wait": 3300
+   }
+  ],
+  "vw": 1620,
+  "vh": 675,
+  "clip": [
+   420,
+   0,
+   1200,
+   675
+  ]
+ },
+ {
+  "name": "home-letters-to-grid",
+  "url": "https://labs.s1d.me/",
+  "css": "body *{visibility:hidden!important}#stage{visibility:visible!important}",
+  "pre": [
+   {
+    "scroll": "#a1"
+   },
+   {
+    "wait": 5800
+   }
+  ],
+  "act": [
+   {
+    "wait": 350
+   },
+   {
+    "scroll": "#a2"
+   },
+   {
+    "wait": 3300
+   }
+  ],
+  "vw": 1620,
+  "vh": 675,
+  "clip": [
+   420,
+   0,
+   1200,
+   675
+  ]
+ },
+ {
+  "name": "home-grid-to-path",
+  "url": "https://labs.s1d.me/",
+  "css": "body *{visibility:hidden!important}#stage{visibility:visible!important}",
+  "pre": [
+   {
+    "scroll": "#a2"
+   },
+   {
+    "wait": 5800
+   }
+  ],
+  "act": [
+   {
+    "wait": 350
+   },
+   {
+    "scroll": "#a3"
+   },
+   {
+    "wait": 3300
+   }
+  ],
+  "vw": 1620,
+  "vh": 675,
+  "clip": [
+   420,
+   0,
+   1200,
+   675
+  ]
+ },
+ {
+  "name": "home-path-to-graph",
+  "url": "https://labs.s1d.me/",
+  "css": "body *{visibility:hidden!important}#stage{visibility:visible!important}",
+  "pre": [
+   {
+    "scroll": "#a3"
+   },
+   {
+    "wait": 5800
+   }
+  ],
+  "act": [
+   {
+    "wait": 350
+   },
+   {
+    "scroll": "#a4"
+   },
+   {
+    "wait": 3300
+   }
+  ],
+  "vw": 1620,
+  "vh": 675,
+  "clip": [
+   420,
+   0,
+   1200,
+   675
+  ]
+ },
+ {
+  "name": "home-document-shatters-sq",
+  "url": "https://labs.s1d.me/",
+  "css": "body *{visibility:hidden!important}#stage{visibility:visible!important}",
+  "pre": [
+   {
+    "wait": 1500
+   }
+  ],
+  "act": [
+   {
+    "wait": 350
+   },
+   {
+    "scroll": "#a1"
+   },
+   {
+    "wait": 3300
+   }
+  ],
+  "vw": 1460,
+  "vh": 1080,
+  "clip": [
+   380,
+   0,
+   1080,
+   1080
+  ]
+ },
+ {
+  "name": "home-letters-to-grid-sq",
+  "url": "https://labs.s1d.me/",
+  "css": "body *{visibility:hidden!important}#stage{visibility:visible!important}",
+  "pre": [
+   {
+    "scroll": "#a1"
+   },
+   {
+    "wait": 5800
+   }
+  ],
+  "act": [
+   {
+    "wait": 350
+   },
+   {
+    "scroll": "#a2"
+   },
+   {
+    "wait": 3300
+   }
+  ],
+  "vw": 1460,
+  "vh": 1080,
+  "clip": [
+   380,
+   0,
+   1080,
+   1080
+  ]
+ },
+ {
+  "name": "home-document-shatters-45",
+  "url": "https://labs.s1d.me/",
+  "css": "body *{visibility:hidden!important}#stage{visibility:visible!important}",
+  "pre": [
+   {
+    "wait": 1500
+   }
+  ],
+  "act": [
+   {
+    "wait": 350
+   },
+   {
+    "scroll": "#a1"
+   },
+   {
+    "wait": 3300
+   }
+  ],
+  "vw": 1460,
+  "vh": 1350,
+  "clip": [
+   380,
+   0,
+   1080,
+   1350
+  ]
+ },
+ {
+  "name": "home-document-shatters-phone",
+  "url": "https://labs.s1d.me/",
+  "css": "body *{visibility:hidden!important}#stage{visibility:visible!important}",
+  "pre": [
+   {
+    "wait": 1500
+   }
+  ],
+  "act": [
+   {
+    "wait": 350
+   },
+   {
+    "scroll": "#a1"
+   },
+   {
+    "wait": 3300
+   }
+  ],
+  "vw": 430,
+  "vh": 932,
+  "mobile": true,
+  "w": 860,
+  "clip": [
+   0,
+   10,
+   430,
+   640
+  ]
+ },
+ {
+  "name": "home-letters-to-grid-45",
+  "url": "https://labs.s1d.me/",
+  "css": "body *{visibility:hidden!important}#stage{visibility:visible!important}",
+  "pre": [
+   {
+    "scroll": "#a1"
+   },
+   {
+    "wait": 5800
+   }
+  ],
+  "act": [
+   {
+    "wait": 350
+   },
+   {
+    "scroll": "#a2"
+   },
+   {
+    "wait": 3300
+   }
+  ],
+  "vw": 1460,
+  "vh": 1350,
+  "clip": [
+   380,
+   0,
+   1080,
+   1350
+  ]
+ },
+ {
+  "name": "home-letters-to-grid-phone",
+  "url": "https://labs.s1d.me/",
+  "css": "body *{visibility:hidden!important}#stage{visibility:visible!important}",
+  "pre": [
+   {
+    "scroll": "#a1"
+   },
+   {
+    "wait": 5800
+   }
+  ],
+  "act": [
+   {
+    "wait": 350
+   },
+   {
+    "scroll": "#a2"
+   },
+   {
+    "wait": 3300
+   }
+  ],
+  "vw": 430,
+  "vh": 932,
+  "mobile": true,
+  "w": 860,
+  "clip": [
+   0,
+   10,
+   430,
+   640
+  ]
+ },
+ {
+  "name": "home-path-to-graph-45",
+  "url": "https://labs.s1d.me/",
+  "css": "body *{visibility:hidden!important}#stage{visibility:visible!important}",
+  "pre": [
+   {
+    "scroll": "#a3"
+   },
+   {
+    "wait": 5800
+   }
+  ],
+  "act": [
+   {
+    "wait": 350
+   },
+   {
+    "scroll": "#a4"
+   },
+   {
+    "wait": 3300
+   }
+  ],
+  "vw": 1460,
+  "vh": 1350,
+  "clip": [
+   380,
+   0,
+   1080,
+   1350
+  ]
+ },
+ {
+  "name": "home-path-to-graph-phone",
+  "url": "https://labs.s1d.me/",
+  "css": "body *{visibility:hidden!important}#stage{visibility:visible!important}",
+  "pre": [
+   {
+    "scroll": "#a3"
+   },
+   {
+    "wait": 5800
+   }
+  ],
+  "act": [
+   {
+    "wait": 350
+   },
+   {
+    "scroll": "#a4"
+   },
+   {
+    "wait": 3300
+   }
+  ],
+  "vw": 430,
+  "vh": 932,
+  "mobile": true,
+  "w": 860,
+  "clip": [
+   0,
+   10,
+   430,
+   640
+  ]
+ },
+ {
+  "name": "home-graph-loop-45",
+  "url": "https://labs.s1d.me/",
+  "css": "body *{visibility:hidden!important}#stage{visibility:visible!important}",
+  "pre": [
+   {
+    "scroll": "#a3"
+   },
+   {
+    "wait": 5800
+   },
+   {
+    "scroll": "#a4"
+   },
+   {
+    "wait": 650
+   }
+  ],
+  "act": [
+   {
+    "wait": 2300
+   }
+  ],
+  "vw": 1460,
+  "vh": 1350,
+  "clip": [
+   380,
+   0,
+   1080,
+   1350
+  ],
+  "pingpong": true
+ }
+]

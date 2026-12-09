@@ -1,0 +1,139 @@
+[
+ {
+  "name": "home-record-to-scrape-169",
+  "url": "https://labs.s1d.me/",
+  "vw": 1200,
+  "vh": 675,
+  "w": 1080,
+  "pre": [
+   {
+    "wait": 3000
+   }
+  ],
+  "act": [
+   {
+    "wait": 500
+   },
+   {
+    "scroll": "#a1",
+    "dur": 2600
+   },
+   {
+    "wait": 2600
+   }
+  ],
+  "note": "s1d labs home: a government notice breaks apart into letters as the scrapers take it. X / LinkedIn."
+ },
+ {
+  "name": "home-scrape-to-data-11",
+  "url": "https://labs.s1d.me/",
+  "vw": 1080,
+  "vh": 1080,
+  "w": 1080,
+  "pre": [
+   {
+    "scroll": "#a1"
+   },
+   {
+    "wait": 3000
+   }
+  ],
+  "act": [
+   {
+    "wait": 400
+   },
+   {
+    "scroll": "#a2",
+    "dur": 2600
+   },
+   {
+    "wait": 2600
+   }
+  ],
+  "note": "s1d labs home: loose letters line up into rows of data. Instagram feed."
+ },
+ {
+  "name": "home-data-to-finding-45",
+  "url": "https://labs.s1d.me/",
+  "vw": 1080,
+  "vh": 1350,
+  "w": 1080,
+  "pre": [
+   {
+    "scroll": "#a2"
+   },
+   {
+    "wait": 3000
+   }
+  ],
+  "act": [
+   {
+    "wait": 400
+   },
+   {
+    "scroll": "#a3",
+    "dur": 2600
+   },
+   {
+    "wait": 2600
+   }
+  ],
+  "note": "s1d labs home: rows of data become one table, and one finding stands out. Instagram portrait."
+ },
+ {
+  "name": "home-team-to-public-phone",
+  "url": "https://labs.s1d.me/",
+  "vw": 430,
+  "vh": 932,
+  "scale": 2,
+  "mobile": true,
+  "w": 860,
+  "pre": [
+   {
+    "scroll": "#a4"
+   },
+   {
+    "wait": 3000
+   }
+  ],
+  "act": [
+   {
+    "wait": 400
+   },
+   {
+    "scroll": "#a5",
+    "dur": 2600
+   },
+   {
+    "wait": 2600
+   }
+  ],
+  "note": "s1d labs home on a phone: the team graph, then the public record. Stories / Reels."
+ },
+ {
+  "name": "home-flythrough-169",
+  "url": "https://labs.s1d.me/",
+  "vw": 1200,
+  "vh": 675,
+  "w": 1080,
+  "pre": [
+   {
+    "wait": 3000
+   }
+  ],
+  "act": [
+   {
+    "wait": 400
+   },
+   {
+    "scroll": "#a6",
+    "dur": 7000
+   },
+   {
+    "wait": 3500
+   }
+  ],
+  "note": "s1d labs home: all six acts in one scroll, record to public. X / LinkedIn.",
+  "max_mb": 14
+ }
+]

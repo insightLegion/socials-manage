@@ -1,0 +1,12 @@
+# data with people's names / scraped posts — never push to the public repo
+reports/
+drafts/replies-*.md
+.x-profile/
+__pycache__/
+compiled/tmp*/
+# private: scraped posts, notes, names of people, drafts
+all-posts.clean.jsonl.txt
+personal.md
+watchlist.json
+drafts/
+.remember/

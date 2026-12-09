@@ -1,0 +1,157 @@
+[
+ {
+  "name": "eci-story-169",
+  "page": "eci",
+  "size": "1080x562",
+  "seconds": 11.0,
+  "gif_mb": 3.25,
+  "gif_width": 1080,
+  "gif_fps": 15,
+  "mp4_mb": 4.47,
+  "parts": [
+   "eci-india-to-bihar-3d",
+   "eci-bihar-to-india-spread",
+   "eci-orange-to-navy",
+   "eci-hex-fly-loop[0:0.5]",
+   "eci-hex-regroup"
+  ]
+ },
+ {
+  "name": "eci-story-45",
+  "page": "eci",
+  "size": "1080x1350",
+  "seconds": 12.3,
+  "gif_mb": 12.99,
+  "gif_width": 1080,
+  "gif_fps": 15,
+  "mp4_mb": 6.12,
+  "parts": [
+   "eci-hero-booth-map",
+   "eci-hero-paper-night",
+   "eci-india-to-bihar-3d-45",
+   "eci-orange-to-navy-45"
+  ]
+ },
+ {
+  "name": "eci-story-phone",
+  "page": "eci",
+  "size": "860x1120",
+  "seconds": 7.9,
+  "gif_mb": 13.56,
+  "gif_width": 860,
+  "gif_fps": 15,
+  "mp4_mb": 4.04,
+  "parts": [
+   "eci-india-to-bihar-3d-phone",
+   "eci-orange-to-navy-phone",
+   "eci-hex-fly-phone[0:0.5]"
+  ]
+ },
+ {
+  "name": "eci-story-sq",
+  "page": "eci",
+  "size": "1080x1080",
+  "seconds": 9.1,
+  "gif_mb": 8.38,
+  "gif_width": 1080,
+  "gif_fps": 15,
+  "mp4_mb": 4.34,
+  "parts": [
+   "eci-hero-paper-night-phone",
+   "eci-india-to-bihar-3d-sq",
+   "eci-orange-to-navy-sq"
+  ]
+ },
+ {
+  "name": "home-story-169",
+  "page": "home",
+  "size": "1080x606",
+  "seconds": 11.0,
+  "gif_mb": 7.47,
+  "gif_width": 1080,
+  "gif_fps": 15,
+  "mp4_mb": 1.53,
+  "parts": [
+   "home-document-shatters",
+   "home-letters-to-grid",
+   "home-grid-to-path",
+   "home-path-to-graph"
+  ]
+ },
+ {
+  "name": "home-story-45",
+  "page": "home",
+  "size": "1080x1350",
+  "seconds": 8.7,
+  "gif_mb": 9.37,
+  "gif_width": 1080,
+  "gif_fps": 15,
+  "mp4_mb": 2.16,
+  "parts": [
+   "home-document-shatters-45",
+   "home-letters-to-grid-45",
+   "home-path-to-graph-45"
+  ]
+ },
+ {
+  "name": "home-story-phone",
+  "page": "home",
+  "size": "860x1280",
+  "seconds": 10.7,
+  "gif_mb": 4.41,
+  "gif_width": 860,
+  "gif_fps": 15,
+  "mp4_mb": 4.82,
+  "parts": [
+   "home-document-shatters-phone",
+   "home-letters-to-grid-phone",
+   "home-path-to-graph-phone"
+  ]
+ },
+ {
+  "name": "home-story-sq",
+  "page": "home",
+  "size": "1080x1080",
+  "seconds": 7.3,
+  "gif_mb": 6.5,
+  "gif_width": 1080,
+  "gif_fps": 15,
+  "mp4_mb": 1.55,
+  "parts": [
+   "home-document-shatters-sq",
+   "home-letters-to-grid-sq"
+  ]
+ },
+ {
+  "name": "up-story-169",
+  "page": "up",
+  "size": "1080x608",
+  "seconds": 5.1,
+  "gif_mb": 1.31,
+  "gif_width": 1080,
+  "gif_fps": 15,
+  "mp4_mb": 0.57,
+  "parts": [
+   "up-mapdraw-169",
+   "up-red-to-blue-scan-169"
+  ]
+ },
+ {
+  "name": "up-story-sq",
+  "page": "up",
+  "size": "1080x1080",
+  "seconds": 19.7,
+  "gif_mb": 6.14,
+  "gif_width": 1080,
+  "gif_fps": 15,
+  "mp4_mb": 6.98,
+  "parts": [
+   "up-mapdraw",
+   "up-zoom-part",
+   "up-grey-to-red",
+   "up-red-to-blue-scan",
+   "up-blue-to-2027",
+   "up-map-to-files"
+  ]
+ }
+]

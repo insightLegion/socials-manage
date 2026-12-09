@@ -1,0 +1,1787 @@
+[
+ {
+  "name": "eci-hero-boot-169",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1200,
+  "vh": 675,
+  "w": 1080,
+  "pre": [],
+  "act": [
+   {
+    "wait": 5200
+   }
+  ],
+  "note": "Page entrance: logo boot, map, the 443.14 crore counter settles. X / LinkedIn.",
+  "settle": 0
+ },
+ {
+  "name": "eci-hero-boot-phone",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 430,
+  "vh": 932,
+  "scale": 2,
+  "mobile": true,
+  "w": 860,
+  "pre": [],
+  "act": [
+   {
+    "wait": 5600
+   }
+  ],
+  "note": "Phone entrance: logo boot, title and counter. Instagram story / Reels.",
+  "settle": 0
+ },
+ {
+  "name": "eci-hero-odo-toggle-11",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1080,
+  "vh": 1080,
+  "w": 1080,
+  "pre": [
+   {
+    "wait": 3500
+   }
+  ],
+  "act": [
+   {
+    "wait": 600
+   },
+   {
+    "click": "#odo"
+   },
+   {
+    "wait": 2400
+   },
+   {
+    "click": "#odo"
+   },
+   {
+    "wait": 1800
+   }
+  ],
+  "note": "Tap the counter: 443.14 crore rolls out to every digit and back. Instagram feed."
+ },
+ {
+  "name": "eci-hero-night-toggle-45",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1080,
+  "vh": 1350,
+  "w": 1080,
+  "pre": [
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "wait": 600
+   },
+   {
+    "click": ".mode button[data-mode='night']"
+   },
+   {
+    "wait": 2200
+   },
+   {
+    "click": ".mode button[data-mode='paper']"
+   },
+   {
+    "wait": 1800
+   }
+  ],
+  "note": "Paper to Night colours and back on the hero map. Instagram portrait."
+ },
+ {
+  "name": "eci-start-lines-169",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1200,
+  "vh": 675,
+  "w": 1080,
+  "pre": [
+   {
+    "scroll": ".civics .ln:nth-child(1)+0.5",
+    "dy": -338
+   },
+   {
+    "wait": 1500
+   }
+  ],
+  "act": [
+   {
+    "wait": 300
+   },
+   {
+    "scroll": ".civics .ln:nth-child(4)+0.5",
+    "dy": -338,
+    "dur": 5000
+   },
+   {
+    "wait": 1800
+   }
+  ],
+  "note": "Four lines light up one by one; the voter box gets stamped DELETED. X / LinkedIn."
+ },
+ {
+  "name": "eci-start-stamp-closeup-11",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1080,
+  "vh": 1080,
+  "w": 1080,
+  "pre": [
+   {
+    "scroll": ".civics .ln:nth-child(3)+0.5",
+    "dy": -540
+   },
+   {
+    "wait": 1800
+   }
+  ],
+  "act": [
+   {
+    "wait": 400
+   },
+   {
+    "scroll": ".civics .ln:nth-child(4)+0.5",
+    "dy": -540,
+    "dur": 700
+   },
+   {
+    "wait": 2600
+   }
+  ],
+  "note": "Close-up: the DELETED stamp hits the voter box, then the letter code S. Instagram feed.",
+  "clip": ".boxcol"
+ },
+ {
+  "name": "eci-start-stamp-phone",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 430,
+  "vh": 932,
+  "scale": 2,
+  "mobile": true,
+  "w": 860,
+  "pre": [
+   {
+    "scroll": ".civics .ln:nth-child(3)+0.5",
+    "dy": -466
+   },
+   {
+    "wait": 1800
+   }
+  ],
+  "act": [
+   {
+    "wait": 400
+   },
+   {
+    "scroll": ".civics .ln:nth-child(4)+0.5",
+    "dy": -466,
+    "dur": 900
+   },
+   {
+    "wait": 2600
+   }
+  ],
+  "note": "Phone: 'If your name is not on it, you cannot vote' and the DELETED stamp. Stories / Reels."
+ },
+ {
+  "name": "eci-start-lines-45",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1080,
+  "vh": 1350,
+  "w": 1080,
+  "pre": [
+   {
+    "scroll": ".civics .ln:nth-child(1)+0.5",
+    "dy": -675
+   },
+   {
+    "wait": 1500
+   }
+  ],
+  "act": [
+   {
+    "wait": 300
+   },
+   {
+    "scroll": ".civics .ln:nth-child(4)+0.5",
+    "dy": -675,
+    "dur": 4500
+   },
+   {
+    "wait": 2000
+   }
+  ],
+  "note": "Portrait: the civics lines and the DELETED stamp. Instagram portrait / LinkedIn."
+ },
+ {
+  "name": "eci-sir-timeline-169",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1200,
+  "vh": 675,
+  "w": 1080,
+  "pre": [
+   {
+    "scroll": "#st-a .step[data-i='0']+0.5",
+    "dy": -338
+   },
+   {
+    "wait": 8000
+   }
+  ],
+  "act": [
+   {
+    "wait": 400
+   },
+   {
+    "scroll": "#st-a .step[data-i='1']+0.5",
+    "dy": -338,
+    "dur": 900
+   },
+   {
+    "wait": 2300
+   },
+   {
+    "scroll": "#st-a .step[data-i='2']+0.5",
+    "dy": -338,
+    "dur": 800
+   },
+   {
+    "wait": 1400
+   },
+   {
+    "scroll": "#st-a .step[data-i='3']+0.5",
+    "dy": -338,
+    "dur": 800
+   },
+   {
+    "wait": 2000
+   },
+   {
+    "scroll": "#st-a .step[data-i='4']+0.5",
+    "dy": -338,
+    "dur": 800
+   },
+   {
+    "wait": 2000
+   }
+  ],
+  "note": "The whole SIR timeline: India, Bihar 2025, 30 more states in 2026, now. X (15 MB).",
+  "max_mb": 15
+ },
+ {
+  "name": "eci-sir-before-bihar-11",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1080,
+  "vh": 1080,
+  "w": 1080,
+  "pre": [
+   {
+    "scroll": "#st-a .step[data-i='0']+0.5",
+    "dy": -540
+   },
+   {
+    "wait": 8000
+   }
+  ],
+  "act": [
+   {
+    "wait": 400
+   },
+   {
+    "scroll": "#st-a .step[data-i='1']+0.5",
+    "dy": -540,
+    "dur": 1200
+   },
+   {
+    "wait": 3600
+   }
+  ],
+  "note": "From 9 lakh booths to Bihar: the map zooms in and the 3D bars rise. Instagram feed."
+ },
+ {
+  "name": "eci-sir-bihar-final-45",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1080,
+  "vh": 1350,
+  "w": 1080,
+  "pre": [
+   {
+    "scroll": "#st-a .step[data-i='1']+0.5",
+    "dy": -675
+   },
+   {
+    "wait": 8000
+   }
+  ],
+  "act": [
+   {
+    "wait": 400
+   },
+   {
+    "scroll": "#st-a .step[data-i='2']+0.5",
+    "dy": -675,
+    "dur": 2500
+   },
+   {
+    "wait": 2500
+   }
+  ],
+  "note": "Bihar draft to final roll: 42.5 lakh becomes 24.5 lakh, the bars sink. Instagram portrait."
+ },
+ {
+  "name": "eci-sir-bihar-to-india-169",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1200,
+  "vh": 675,
+  "w": 1080,
+  "pre": [
+   {
+    "scroll": "#st-a .step[data-i='2']+0.5",
+    "dy": -338
+   },
+   {
+    "wait": 8000
+   }
+  ],
+  "act": [
+   {
+    "wait": 400
+   },
+   {
+    "scroll": "#st-a .step[data-i='3']+0.5",
+    "dy": -338,
+    "dur": 1000
+   },
+   {
+    "wait": 3200
+   }
+  ],
+  "note": "Zoom out from Bihar: in 2026 the SIR spreads to 30 more states (orange). X / LinkedIn."
+ },
+ {
+  "name": "eci-sir-orange-to-navy-11",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1080,
+  "vh": 1080,
+  "w": 1080,
+  "pre": [
+   {
+    "scroll": "#st-a .step[data-i='3']+0.5",
+    "dy": -540
+   },
+   {
+    "wait": 8000
+   }
+  ],
+  "act": [
+   {
+    "wait": 400
+   },
+   {
+    "scroll": "#st-a .step[data-i='4']+0.5",
+    "dy": -540,
+    "dur": 1000
+   },
+   {
+    "wait": 3200
+   }
+  ],
+  "note": "2026 to now: draft-only states (orange) turn to final rolls (navy). Instagram feed."
+ },
+ {
+  "name": "eci-sir-timeline-phone",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 430,
+  "vh": 932,
+  "scale": 2,
+  "mobile": true,
+  "w": 860,
+  "pre": [
+   {
+    "scroll": "#st-a .step[data-i='0']",
+    "dy": 0
+   },
+   {
+    "wait": 8000
+   }
+  ],
+  "act": [
+   {
+    "wait": 400
+   },
+   {
+    "scroll": "#st-a .step[data-i='1']",
+    "dy": 0,
+    "dur": 800
+   },
+   {
+    "wait": 2300
+   },
+   {
+    "scroll": "#st-a .step[data-i='2']",
+    "dy": 0,
+    "dur": 700
+   },
+   {
+    "wait": 1300
+   },
+   {
+    "scroll": "#st-a .step[data-i='3']",
+    "dy": 0,
+    "dur": 700
+   },
+   {
+    "wait": 1900
+   },
+   {
+    "scroll": "#st-a .step[data-i='4']",
+    "dy": 186,
+    "dur": 700
+   },
+   {
+    "wait": 1900
+   }
+  ],
+  "note": "Phone: the whole SIR timeline from Before to Now. Reels / TikTok / Stories (15 MB).",
+  "max_mb": 15
+ },
+ {
+  "name": "eci-sir-bihar-phone",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 430,
+  "vh": 932,
+  "scale": 2,
+  "mobile": true,
+  "w": 860,
+  "pre": [
+   {
+    "scroll": "#st-a .step[data-i='0']",
+    "dy": 0
+   },
+   {
+    "wait": 8000
+   }
+  ],
+  "act": [
+   {
+    "wait": 400
+   },
+   {
+    "scroll": "#st-a .step[data-i='1']",
+    "dy": 0,
+    "dur": 1000
+   },
+   {
+    "wait": 3600
+   }
+  ],
+  "note": "Phone: zoom into Bihar, counter climbs to 42.5 lakh, bars rise. Stories / Reels."
+ },
+ {
+  "name": "eci-sir-spread-phone",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 430,
+  "vh": 932,
+  "scale": 2,
+  "mobile": true,
+  "w": 860,
+  "pre": [
+   {
+    "scroll": "#st-a .step[data-i='2']",
+    "dy": 0
+   },
+   {
+    "wait": 8000
+   }
+  ],
+  "act": [
+   {
+    "wait": 400
+   },
+   {
+    "scroll": "#st-a .step[data-i='3']",
+    "dy": 0,
+    "dur": 900
+   },
+   {
+    "wait": 2600
+   },
+   {
+    "scroll": "#st-a .step[data-i='4']",
+    "dy": 186,
+    "dur": 900
+   },
+   {
+    "wait": 2400
+   }
+  ],
+  "note": "Phone: Bihar to India 2026 to now, orange then navy. Stories / Reels.",
+  "max_mb": 12
+ },
+ {
+  "name": "eci-sir-bihar-bars-pp-169",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1200,
+  "vh": 675,
+  "w": 1080,
+  "pre": [
+   {
+    "scroll": "#st-a .step[data-i='1']",
+    "dy": -237
+   },
+   {
+    "wait": 8000
+   }
+  ],
+  "act": [
+   {
+    "wait": 300
+   },
+   {
+    "scroll": "#st-a .step[data-i='1']",
+    "dy": 60,
+    "dur": 2500
+   },
+   {
+    "wait": 1200
+   }
+  ],
+  "note": "Pingpong loop: Bihar's 225 seats rise as 3D bars and sink again. X / LinkedIn.",
+  "pingpong": true
+ },
+ {
+  "name": "eci-sir-night-169",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1200,
+  "vh": 675,
+  "w": 1080,
+  "pre": [
+   {
+    "click": ".mode button[data-mode='night']"
+   },
+   {
+    "scroll": "#st-a .step[data-i='2']+0.5",
+    "dy": -338
+   },
+   {
+    "wait": 8000
+   }
+  ],
+  "act": [
+   {
+    "wait": 400
+   },
+   {
+    "scroll": "#st-a .step[data-i='3']+0.5",
+    "dy": -338,
+    "dur": 900
+   },
+   {
+    "wait": 2600
+   },
+   {
+    "scroll": "#st-a .step[data-i='4']+0.5",
+    "dy": -338,
+    "dur": 900
+   },
+   {
+    "wait": 2400
+   }
+  ],
+  "note": "Night colours: Bihar, then 2026, then now on the dark map. X / LinkedIn.",
+  "max_mb": 12
+ },
+ {
+  "name": "eci-sir-night-phone",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 430,
+  "vh": 932,
+  "scale": 2,
+  "mobile": true,
+  "w": 860,
+  "pre": [
+   {
+    "click": ".mode button[data-mode='night']"
+   },
+   {
+    "scroll": "#st-a .step[data-i='0']",
+    "dy": 0
+   },
+   {
+    "wait": 8000
+   }
+  ],
+  "act": [
+   {
+    "wait": 400
+   },
+   {
+    "scroll": "#st-a .step[data-i='1']",
+    "dy": 0,
+    "dur": 900
+   },
+   {
+    "wait": 3300
+   }
+  ],
+  "note": "Phone, night colours: India to Bihar with the 3D bars. Stories / Reels."
+ },
+ {
+  "name": "eci-sir-slow-45",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1080,
+  "vh": 1350,
+  "w": 1080,
+  "pre": [
+   {
+    "scroll": "#sir",
+    "dy": -810
+   },
+   {
+    "wait": 8000
+   }
+  ],
+  "act": [
+   {
+    "wait": 300
+   },
+   {
+    "scroll": "#st-a .step[data-i='1']+0.5",
+    "dy": -675,
+    "dur": 5500
+   },
+   {
+    "wait": 3200
+   }
+  ],
+  "note": "Slow scroll into the SIR story: the booth map arrives, then Bihar. Instagram portrait.",
+  "max_mb": 14
+ },
+ {
+  "name": "eci-sir-now-pp-45",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1080,
+  "vh": 1350,
+  "w": 1080,
+  "pre": [
+   {
+    "scroll": "#st-a .step[data-i='3']+0.5",
+    "dy": -675
+   },
+   {
+    "wait": 8000
+   }
+  ],
+  "act": [
+   {
+    "wait": 200
+   },
+   {
+    "scroll": "#st-a .step[data-i='4']+0.5",
+    "dy": -675,
+    "dur": 700
+   },
+   {
+    "wait": 2600
+   }
+  ],
+  "note": "Pingpong loop: orange (draft only) and navy (final) states swap. Instagram portrait.",
+  "pingpong": true
+ },
+ {
+  "name": "eci-sir-counter-closeup-11",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1080,
+  "vh": 1080,
+  "w": 1080,
+  "pre": [
+   {
+    "scroll": "#st-a .step[data-i='0']+0.5",
+    "dy": -540
+   },
+   {
+    "wait": 8000
+   }
+  ],
+  "act": [
+   {
+    "wait": 300
+   },
+   {
+    "scroll": "#st-a .step[data-i='1']+0.5",
+    "dy": -540,
+    "dur": 700
+   },
+   {
+    "wait": 2000
+   },
+   {
+    "scroll": "#st-a .step[data-i='2']+0.5",
+    "dy": -540,
+    "dur": 700
+   },
+   {
+    "wait": 2000
+   }
+  ],
+  "note": "Close-up of the counter and Bihar bars: 9 lakh, 42.5 lakh, 24.5 lakh. Instagram feed.",
+  "clip": [
+   0,
+   0,
+   1080,
+   720
+  ]
+ },
+ {
+  "name": "eci-change-upbars-169",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1200,
+  "vh": 675,
+  "w": 1080,
+  "pre": [
+   {
+    "scroll": "#upbox",
+    "dy": -675
+   },
+   {
+    "wait": 2500
+   }
+  ],
+  "act": [
+   {
+    "wait": 300
+   },
+   {
+    "scroll": "#upbox",
+    "dy": -168,
+    "dur": 3500
+   },
+   {
+    "wait": 1500
+   }
+  ],
+  "note": "Uttar Pradesh bars grow out of the page; the removed names break away. X / LinkedIn."
+ },
+ {
+  "name": "eci-change-upbars-11",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1080,
+  "vh": 1080,
+  "w": 1080,
+  "pre": [
+   {
+    "scroll": "#upbox",
+    "dy": -1080
+   },
+   {
+    "wait": 2500
+   }
+  ],
+  "act": [
+   {
+    "wait": 300
+   },
+   {
+    "scroll": "#upbox",
+    "dy": -324,
+    "dur": 3500
+   },
+   {
+    "wait": 1500
+   }
+  ],
+  "note": "Square: UP roll bars grow and the 2.81 crore cut breaks away. Instagram feed."
+ },
+ {
+  "name": "eci-change-lucknow-169",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1200,
+  "vh": 675,
+  "w": 1080,
+  "pre": [
+   {
+    "scroll": ".lko-pin",
+    "dy": 0
+   },
+   {
+    "scroll": ".lko-pin",
+    "dy": -60
+   },
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "wait": 300
+   },
+   {
+    "scroll": ".lko-pin",
+    "dy": 600,
+    "dur": 4500
+   },
+   {
+    "wait": 1500
+   }
+  ],
+  "note": "Lucknow, seat by seat: the flat map lifts into 3D blocks and turns. X / LinkedIn."
+ },
+ {
+  "name": "eci-change-lucknow-45",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1080,
+  "vh": 1350,
+  "w": 1080,
+  "pre": [
+   {
+    "scroll": ".lko-pin",
+    "dy": -60
+   },
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "wait": 300
+   },
+   {
+    "scroll": ".lko-pin",
+    "dy": 1150,
+    "dur": 4500
+   },
+   {
+    "wait": 1500
+   }
+  ],
+  "note": "Portrait: Lucknow constituencies rise into 3D blocks and turn. Instagram portrait."
+ },
+ {
+  "name": "eci-change-lucknow-phone",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 430,
+  "vh": 932,
+  "scale": 2,
+  "mobile": true,
+  "w": 860,
+  "pre": [
+   {
+    "scroll": ".lko-pin",
+    "dy": -100
+   },
+   {
+    "wait": 5000
+   }
+  ],
+  "act": [
+   {
+    "wait": 300
+   },
+   {
+    "scroll": ".lko-pin",
+    "dy": 520,
+    "dur": 4500
+   },
+   {
+    "wait": 1500
+   }
+  ],
+  "note": "Phone: Lucknow seats lift into 3D as you scroll. Stories / Reels.",
+  "max_mb": 10
+ },
+ {
+  "name": "eci-change-lucknow-night-11",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1080,
+  "vh": 1080,
+  "w": 1080,
+  "pre": [
+   {
+    "click": ".mode button[data-mode='night']"
+   },
+   {
+    "scroll": ".lko-pin",
+    "dy": -60
+   },
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "wait": 300
+   },
+   {
+    "scroll": ".lko-pin",
+    "dy": 880,
+    "dur": 4500
+   },
+   {
+    "wait": 1500
+   }
+  ],
+  "note": "Night colours: Lucknow's seats lift into glowing 3D blocks. Instagram feed."
+ },
+ {
+  "name": "eci-pile-map-to-states-169",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1200,
+  "vh": 675,
+  "w": 1080,
+  "pre": [
+   {
+    "scroll": "#st-v .step[data-i='0']+0.5",
+    "dy": -338
+   },
+   {
+    "wait": 5000
+   }
+  ],
+  "act": [
+   {
+    "wait": 400
+   },
+   {
+    "scroll": "#st-v .step[data-i='1']+0.5",
+    "dy": -338,
+    "dur": 1200
+   },
+   {
+    "wait": 3400
+   }
+  ],
+  "note": "38.6 lakh PDFs as hexagons fly from the India map into one bar per state. X / LinkedIn."
+ },
+ {
+  "name": "eci-pile-states-to-rolls-11",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1080,
+  "vh": 1080,
+  "w": 1080,
+  "pre": [
+   {
+    "scroll": "#st-v .step[data-i='1']+0.5",
+    "dy": -540
+   },
+   {
+    "wait": 5000
+   }
+  ],
+  "act": [
+   {
+    "wait": 400
+   },
+   {
+    "scroll": "#st-v .step[data-i='2']+0.5",
+    "dy": -540,
+    "dur": 1200
+   },
+   {
+    "wait": 3400
+   }
+  ],
+  "note": "The hexagons regroup from states into one column per roll. Instagram feed."
+ },
+ {
+  "name": "eci-pile-full-45",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1080,
+  "vh": 1350,
+  "w": 1080,
+  "pre": [
+   {
+    "scroll": "#st-v .step[data-i='0']+0.5",
+    "dy": -675
+   },
+   {
+    "wait": 5000
+   }
+  ],
+  "act": [
+   {
+    "wait": 400
+   },
+   {
+    "scroll": "#st-v .step[data-i='1']+0.5",
+    "dy": -675,
+    "dur": 1000
+   },
+   {
+    "wait": 2800
+   },
+   {
+    "scroll": "#st-v .step[data-i='2']+0.5",
+    "dy": -675,
+    "dur": 1000
+   },
+   {
+    "wait": 2800
+   }
+  ],
+  "note": "Hexagon grid: map, then states, then rolls. Instagram portrait.",
+  "max_mb": 12
+ },
+ {
+  "name": "eci-pile-full-phone",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 430,
+  "vh": 932,
+  "scale": 2,
+  "mobile": true,
+  "w": 860,
+  "pre": [
+   {
+    "scroll": "#st-v .step[data-i='0']",
+    "dy": 0
+   },
+   {
+    "wait": 5000
+   }
+  ],
+  "act": [
+   {
+    "wait": 400
+   },
+   {
+    "scroll": "#st-v .step[data-i='1']",
+    "dy": 0,
+    "dur": 900
+   },
+   {
+    "wait": 2800
+   },
+   {
+    "scroll": "#st-v .step[data-i='2']",
+    "dy": 186,
+    "dur": 900
+   },
+   {
+    "wait": 2800
+   }
+  ],
+  "note": "Phone: the PDF hexagons regroup from map to states to rolls. Reels / Stories.",
+  "max_mb": 12
+ },
+ {
+  "name": "eci-pile-hexfly-pp-169",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1200,
+  "vh": 675,
+  "w": 1080,
+  "pre": [
+   {
+    "scroll": "#st-v .step[data-i='0']+0.5",
+    "dy": -338
+   },
+   {
+    "wait": 5000
+   }
+  ],
+  "act": [
+   {
+    "wait": 200
+   },
+   {
+    "scroll": "#st-v .step[data-i='1']+0.5",
+    "dy": -338,
+    "dur": 500
+   },
+   {
+    "wait": 3000
+   }
+  ],
+  "note": "Pingpong loop: hexagons fly between the India map and the state bars. X / LinkedIn.",
+  "pingpong": true,
+  "clip": [
+   0,
+   40,
+   1200,
+   635
+  ]
+ },
+ {
+  "name": "eci-pile-night-45",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1080,
+  "vh": 1350,
+  "w": 1080,
+  "pre": [
+   {
+    "click": ".mode button[data-mode='night']"
+   },
+   {
+    "scroll": "#st-v .step[data-i='1']+0.5",
+    "dy": -675
+   },
+   {
+    "wait": 5000
+   }
+  ],
+  "act": [
+   {
+    "wait": 400
+   },
+   {
+    "scroll": "#st-v .step[data-i='2']+0.5",
+    "dy": -675,
+    "dur": 1000
+   },
+   {
+    "wait": 3200
+   }
+  ],
+  "note": "Night colours: hexagons regroup from states into rolls. Instagram portrait."
+ },
+ {
+  "name": "eci-pile-map-phone",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 430,
+  "vh": 932,
+  "scale": 2,
+  "mobile": true,
+  "w": 860,
+  "pre": [
+   {
+    "scroll": "#pdfs",
+    "dy": 0
+   },
+   {
+    "wait": 3000
+   }
+  ],
+  "act": [
+   {
+    "wait": 300
+   },
+   {
+    "scroll": "#st-v .step[data-i='0']",
+    "dy": 0,
+    "dur": 2500
+   },
+   {
+    "wait": 2000
+   }
+  ],
+  "note": "Phone: 'Where the data comes from' scrolls into the hexagon map of India. Stories."
+ },
+ {
+  "name": "eci-pile-rolls-pp-11",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1080,
+  "vh": 1080,
+  "w": 1080,
+  "pre": [
+   {
+    "scroll": "#st-v .step[data-i='1']+0.5",
+    "dy": -540
+   },
+   {
+    "wait": 5000
+   }
+  ],
+  "act": [
+   {
+    "wait": 200
+   },
+   {
+    "scroll": "#st-v .step[data-i='2']+0.5",
+    "dy": -540,
+    "dur": 500
+   },
+   {
+    "wait": 3000
+   }
+  ],
+  "note": "Pingpong loop: state bars and roll columns trade hexagons. Instagram feed.",
+  "pingpong": true
+ },
+ {
+  "name": "eci-read-rolls-phone",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 430,
+  "vh": 932,
+  "scale": 2,
+  "mobile": true,
+  "w": 860,
+  "pre": [
+   {
+    "scroll": "#read",
+    "dy": 0
+   },
+   {
+    "wait": 3000
+   }
+  ],
+  "act": [
+   {
+    "wait": 300
+   },
+   {
+    "scroll": "#read+0.68",
+    "dy": 0,
+    "dur": 5500
+   },
+   {
+    "wait": 1200
+   }
+  ],
+  "note": "Phone: swipe through five rolls, one India map each, as you scroll. Stories / Reels.",
+  "max_mb": 10
+ },
+ {
+  "name": "eci-hero-odo-closeup-169",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1200,
+  "vh": 675,
+  "w": 1080,
+  "pre": [
+   {
+    "wait": 3500
+   }
+  ],
+  "act": [
+   {
+    "wait": 500
+   },
+   {
+    "click": "#odo"
+   },
+   {
+    "wait": 2400
+   },
+   {
+    "click": "#odo"
+   },
+   {
+    "wait": 1800
+   }
+  ],
+  "note": "Close-up: 443.14 crore rows rolls out to 4,43,14,85,813 and back. X / LinkedIn.",
+  "clip": [
+   0,
+   300,
+   640,
+   360
+  ]
+ },
+ {
+  "name": "eci-register-hover-169",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1200,
+  "vh": 675,
+  "w": 1080,
+  "pre": [
+   {
+    "scroll": "#reg",
+    "dy": -60
+   },
+   {
+    "wait": 2500
+   }
+  ],
+  "act": [
+   {
+    "move": [
+     [
+      360,
+      140
+     ],
+     [
+      520,
+      180
+     ],
+     [
+      680,
+      225
+     ],
+     [
+      820,
+      265
+     ],
+     [
+      980,
+      300
+     ],
+     [
+      1100,
+      345
+     ],
+     [
+      820,
+      390
+     ]
+    ],
+    "dur": 5000
+   },
+   {
+    "wait": 500
+   }
+  ],
+  "note": "Status of each roll, by state: hover tooltips on the table. X / LinkedIn."
+ },
+ {
+  "name": "eci-register-hover-45",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1080,
+  "vh": 1350,
+  "w": 1080,
+  "pre": [
+   {
+    "scroll": "#reg",
+    "dy": -99
+   },
+   {
+    "wait": 2500
+   }
+  ],
+  "act": [
+   {
+    "move": [
+     [
+      330,
+      180
+     ],
+     [
+      470,
+      230
+     ],
+     [
+      600,
+      300
+     ],
+     [
+      740,
+      350
+     ],
+     [
+      880,
+      420
+     ],
+     [
+      1000,
+      470
+     ],
+     [
+      700,
+      560
+     ],
+     [
+      470,
+      630
+     ]
+    ],
+    "dur": 5500
+   },
+   {
+    "wait": 500
+   }
+  ],
+  "note": "Portrait: hover the status table, state by state and roll by roll. Instagram portrait / LinkedIn."
+ },
+ {
+  "name": "eci-downloads-search-closeup-169",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1200,
+  "vh": 675,
+  "w": 1080,
+  "pre": [
+   {
+    "scroll": "#dl-q",
+    "dy": -148
+   },
+   {
+    "wait": 2500
+   }
+  ],
+  "act": [
+   {
+    "wait": 400
+   },
+   {
+    "click": "#dl-q"
+   },
+   {
+    "key": "p"
+   },
+   {
+    "wait": 220
+   },
+   {
+    "key": "r"
+   },
+   {
+    "wait": 220
+   },
+   {
+    "key": "a"
+   },
+   {
+    "wait": 220
+   },
+   {
+    "key": "d"
+   },
+   {
+    "wait": 220
+   },
+   {
+    "key": "e"
+   },
+   {
+    "wait": 220
+   },
+   {
+    "key": "s"
+   },
+   {
+    "wait": 220
+   },
+   {
+    "key": "h"
+   },
+   {
+    "wait": 220
+   },
+   {
+    "wait": 2000
+   }
+  ],
+  "note": "Close-up: type 'pradesh' and the download list shrinks to five states. X / LinkedIn.",
+  "clip": [
+   0,
+   110,
+   720,
+   405
+  ]
+ },
+ {
+  "name": "eci-downloads-search-phone",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 430,
+  "vh": 932,
+  "scale": 2,
+  "mobile": true,
+  "w": 860,
+  "pre": [
+   {
+    "scroll": "#dl-q",
+    "dy": -111
+   },
+   {
+    "wait": 2500
+   }
+  ],
+  "act": [
+   {
+    "wait": 400
+   },
+   {
+    "click": "#dl-q"
+   },
+   {
+    "key": "b"
+   },
+   {
+    "wait": 250
+   },
+   {
+    "key": "i"
+   },
+   {
+    "wait": 250
+   },
+   {
+    "key": "h"
+   },
+   {
+    "wait": 250
+   },
+   {
+    "key": "a"
+   },
+   {
+    "wait": 250
+   },
+   {
+    "key": "r"
+   },
+   {
+    "wait": 250
+   },
+   {
+    "wait": 2200
+   }
+  ],
+  "note": "Phone: search the downloads for Bihar. Stories."
+ },
+ {
+  "name": "eci-team-cards-169",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1200,
+  "vh": 675,
+  "w": 1080,
+  "pre": [
+   {
+    "scroll": "#method",
+    "dy": 0
+   },
+   {
+    "wait": 2000
+   }
+  ],
+  "act": [
+   {
+    "wait": 300
+   },
+   {
+    "scroll": "#team",
+    "dy": 0,
+    "dur": 3000
+   },
+   {
+    "wait": 1500
+   }
+  ],
+  "note": "From the method note to 'The team' cards. LinkedIn / X."
+ },
+ {
+  "name": "eci-team-cards-phone",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 430,
+  "vh": 932,
+  "scale": 2,
+  "mobile": true,
+  "w": 860,
+  "pre": [
+   {
+    "wait": 5000
+   },
+   {
+    "scroll": "#team",
+    "dy": 0
+   },
+   {
+    "wait": 2000
+   }
+  ],
+  "act": [
+   {
+    "wait": 300
+   },
+   {
+    "scroll": "#team+0.7",
+    "dy": 0,
+    "dur": 4500
+   },
+   {
+    "wait": 1200
+   }
+  ],
+  "note": "Phone: scroll through the team cards. Stories / LinkedIn."
+ },
+ {
+  "name": "eci-team-cards-11",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1080,
+  "vh": 1080,
+  "w": 1080,
+  "pre": [
+   {
+    "scroll": "#method",
+    "dy": 0
+   },
+   {
+    "wait": 2000
+   }
+  ],
+  "act": [
+   {
+    "wait": 300
+   },
+   {
+    "scroll": "#team",
+    "dy": 0,
+    "dur": 2800
+   },
+   {
+    "wait": 1800
+   }
+  ],
+  "note": "Square: the team cards slide in. Instagram feed / LinkedIn."
+ },
+ {
+  "name": "eci-flythrough-fast-169",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1200,
+  "vh": 675,
+  "w": 1080,
+  "pre": [
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "wait": 300
+   },
+   {
+    "scroll": "bottom",
+    "dur": 7000
+   },
+   {
+    "wait": 600
+   }
+  ],
+  "note": "Fast flythrough of the whole page, hero to footer. X / LinkedIn.",
+  "max_mb": 15
+ },
+ {
+  "name": "eci-flythrough-fast-phone",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 430,
+  "vh": 932,
+  "scale": 2,
+  "mobile": true,
+  "w": 860,
+  "pre": [
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "wait": 300
+   },
+   {
+    "scroll": "bottom",
+    "dur": 7000
+   },
+   {
+    "wait": 600
+   }
+  ],
+  "note": "Phone: the whole page in seven seconds. Reels / TikTok.",
+  "max_mb": 15
+ },
+ {
+  "name": "eci-flythrough-slow-11",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1080,
+  "vh": 1080,
+  "w": 1080,
+  "pre": [
+   {
+    "wait": 5000
+   }
+  ],
+  "act": [
+   {
+    "wait": 300
+   },
+   {
+    "scroll": "#sir",
+    "dy": 0,
+    "dur": 6500
+   },
+   {
+    "wait": 1500
+   }
+  ],
+  "note": "Slow scroll from the hero through the civics lines to the booth map. Instagram feed.",
+  "max_mb": 12
+ },
+ {
+  "name": "eci-sir-bihar-night-45",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1080,
+  "vh": 1350,
+  "w": 1080,
+  "pre": [
+   {
+    "click": ".mode button[data-mode='night']"
+   },
+   {
+    "scroll": "#st-a .step[data-i='0']+0.5",
+    "dy": -675
+   },
+   {
+    "wait": 8000
+   }
+  ],
+  "act": [
+   {
+    "wait": 400
+   },
+   {
+    "scroll": "#st-a .step[data-i='1']+0.5",
+    "dy": -675,
+    "dur": 1200
+   },
+   {
+    "wait": 3600
+   }
+  ],
+  "note": "Night colours, portrait: India's booth map zooms into Bihar and the 3D bars rise. Instagram portrait.",
+  "max_mb": 10
+ },
+ {
+  "name": "eci-flythrough-fast-45",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1080,
+  "vh": 1350,
+  "w": 1080,
+  "pre": [
+   {
+    "wait": 4000
+   }
+  ],
+  "act": [
+   {
+    "wait": 300
+   },
+   {
+    "scroll": "bottom",
+    "dur": 7000
+   },
+   {
+    "wait": 600
+   }
+  ],
+  "note": "Portrait: the whole page in seven seconds, hero to footer. Instagram portrait / LinkedIn.",
+  "max_mb": 15
+ },
+ {
+  "name": "eci-start-stamp-night-169",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1200,
+  "vh": 675,
+  "w": 1080,
+  "pre": [
+   {
+    "click": ".mode button[data-mode='night']"
+   },
+   {
+    "scroll": ".civics .ln:nth-child(3)+0.5",
+    "dy": -338
+   },
+   {
+    "wait": 1800
+   }
+  ],
+  "act": [
+   {
+    "wait": 400
+   },
+   {
+    "scroll": ".civics .ln:nth-child(4)+0.5",
+    "dy": -338,
+    "dur": 800
+   },
+   {
+    "wait": 2600
+   }
+  ],
+  "note": "Night colours: 'you cannot vote' and the DELETED stamp. X / LinkedIn."
+ }
+]

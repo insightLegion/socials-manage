@@ -1,0 +1,8 @@
+[
+ {"name": "test-up-s1-enter", "url": "https://labs.s1d.me/up-eci", "vw": 1200, "vh": 675,
+  "pre": [{"scroll": "#basics"}, {"wait": 1200}],
+  "act": [{"scroll": "#s1", "dur": 1800}, {"wait": 2500}]},
+ {"name": "test-up-hover-pp", "url": "https://labs.s1d.me/up-eci", "vw": 1200, "vh": 675, "pingpong": true,
+  "pre": [{"scroll": "#s1"}, {"wait": 2000}],
+  "act": [{"move": [[200, 150], [350, 300], [500, 350], [600, 420]], "dur": 3000}]}
+]
