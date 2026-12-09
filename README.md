@@ -32,8 +32,8 @@ accounts and ip. x scraping is fragile by nature (markup changes, rate limits) â
 
 the useful, safe shape: **collect on pc â†’ sync reports up**.
 - pc runs `monitor.py` (cron / task scheduler), writes `reports/` and `drafts/replies-*.md`
-- push just the reports to the vps or your bucket so you can read them anywhere, e.g.
-  `rclone copy reports/ vps:~/temp-use/socials-manage/reports/` or `mybucket put reports ...`
+- push just the reports to the vps so you can read them anywhere, e.g.
+  `rclone copy reports/ vps:~/temp-use/socials-manage/reports/`
 - you read the report, write replies by hand in the drafts file, send them yourself.
 
 auto-posting and auto-replying are deliberately **not** built: against x's rules, and on a live
@@ -53,4 +53,4 @@ so they never reach this public repo. only the code and `drafts/posts.md` (your 
 python3 -m http.server -d compiled 8000                                         # then open :8000
 ```
 
-`compiled/index.html` shows the loops with GIF and MP4 downloads. It also converts in the browser (to MP4 or GIF, scale %, FPS, a target size as a % of the GIF). The bucket copy is in `from-box/gifs-social/compiled`.
+`compiled/index.html` shows the loops with GIF and MP4 downloads. It also converts in the browser (to MP4 or GIF, scale %, FPS, a target size as a % of the GIF).
