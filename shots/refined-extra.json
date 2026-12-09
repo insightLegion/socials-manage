@@ -1,0 +1,163 @@
+[
+ {
+  "name": "up-boot",
+  "url": "https://labs.s1d.me/up-eci",
+  "vw": 1080,
+  "vh": 1080,
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) C.prototype.fillText = C.prototype.strokeText = function () {};document.addEventListener('DOMContentLoaded',()=>{const s=document.createElement('style');s.textContent=\"body *{visibility:hidden!important}#boot,#boot *,#map{visibility:visible!important}\";document.head.append(s)});",
+  "css": "body *{visibility:hidden!important}#boot,#boot *,#map{visibility:visible!important}",
+  "pre": [
+   {
+    "wait": 300
+   }
+  ],
+  "act": [
+   {
+    "eval": "setTimeout(()=>location.reload(),0)"
+   },
+   {
+    "wait": 5200
+   }
+  ],
+  "max_mb": 14
+ },
+ {
+  "name": "eci-boot",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1080,
+  "vh": 1080,
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) C.prototype.fillText = C.prototype.strokeText = function () {};document.addEventListener('DOMContentLoaded',()=>{const s=document.createElement('style');s.textContent=\"body *{visibility:hidden!important}#boot,#boot *,#hero-cv{visibility:visible!important}\";document.head.append(s)});",
+  "css": "body *{visibility:hidden!important}#boot,#boot *,#hero-cv{visibility:visible!important}",
+  "pre": [
+   {
+    "wait": 300
+   }
+  ],
+  "act": [
+   {
+    "eval": "setTimeout(()=>location.reload(),0)"
+   },
+   {
+    "wait": 5200
+   }
+  ],
+  "max_mb": 14
+ },
+ {
+  "name": "home-boot",
+  "url": "https://labs.s1d.me/",
+  "vw": 1080,
+  "vh": 1080,
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) C.prototype.fillText = C.prototype.strokeText = function () {};document.addEventListener('DOMContentLoaded',()=>{const s=document.createElement('style');s.textContent=\"body *{visibility:hidden!important}#boot,#boot *,#stage{visibility:visible!important}\";document.head.append(s)});",
+  "css": "body *{visibility:hidden!important}#boot,#boot *,#stage{visibility:visible!important}",
+  "pre": [
+   {
+    "wait": 300
+   }
+  ],
+  "act": [
+   {
+    "eval": "setTimeout(()=>location.reload(),0)"
+   },
+   {
+    "wait": 5200
+   }
+  ],
+  "max_mb": 14
+ },
+ {
+  "name": "eci-upbars",
+  "url": "https://labs.s1d.me/the-eci-project",
+  "vw": 1200,
+  "vh": 675,
+  "init_js": "for (const C of [CanvasRenderingContext2D, window.OffscreenCanvasRenderingContext2D]) if (C) C.prototype.fillText = C.prototype.strokeText = function () {};",
+  "css": "body *{visibility:hidden!important}#upbox .uptrack,#upbox .uptrack i,#upbox .uptrack em{visibility:visible!important}",
+  "clip": "#upbox .upbars",
+  "pre": [
+   {
+    "scroll": "#upbox",
+    "dy": -900
+   },
+   {
+    "wait": 1500
+   }
+  ],
+  "act": [
+   {
+    "scroll": "#upbox",
+    "dy": -150,
+    "dur": 1400
+   },
+   {
+    "wait": 3000
+   }
+  ],
+  "max_mb": 14
+ },
+ {
+  "name": "home-public",
+  "url": "https://labs.s1d.me/",
+  "vw": 1620,
+  "vh": 675,
+  "css": "body *{visibility:hidden!important}#stage{visibility:visible!important}",
+  "clip": [
+   420,
+   0,
+   1200,
+   675
+  ],
+  "pre": [
+   {
+    "scroll": "#a4"
+   },
+   {
+    "wait": 5500
+   }
+  ],
+  "act": [
+   {
+    "wait": 350
+   },
+   {
+    "scroll": "#a5"
+   },
+   {
+    "wait": 4200
+   }
+  ],
+  "max_mb": 14
+ },
+ {
+  "name": "home-cards",
+  "url": "https://labs.s1d.me/",
+  "vw": 1620,
+  "vh": 675,
+  "css": "body *{visibility:hidden!important}#stage{visibility:visible!important}",
+  "clip": [
+   420,
+   0,
+   1200,
+   675
+  ],
+  "pre": [
+   {
+    "scroll": "#a5"
+   },
+   {
+    "wait": 5500
+   }
+  ],
+  "act": [
+   {
+    "wait": 350
+   },
+   {
+    "scroll": "#a6"
+   },
+   {
+    "wait": 4500
+   }
+  ],
+  "max_mb": 14
+ }
+]

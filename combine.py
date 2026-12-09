@@ -10,28 +10,42 @@ from PIL import Image, ImageChops, ImageStat
 
 FPS = 15
 MAX_MB = 15  # X limit
-# Order checked frame by frame: each part starts where the previous one ends.
-# "name[a:b]" keeps that fraction of a part (the loops: only the forward half).
-CHAINS = {
-    "up-story-sq": ((1080, 1080), ["up-mapdraw", "up-zoom-part", "up-grey-to-red", "up-red-to-blue-scan",
-                                   "up-blue-to-2027", "up-map-to-files"]),
-    "up-story-169": ((1080, 608), ["up-mapdraw-169", "up-red-to-blue-scan-169"]),
-    "eci-story-169": ((1080, 562), ["eci-india-to-bihar-3d", "eci-bihar-to-india-spread", "eci-orange-to-navy",
-                                    "eci-hex-fly-loop[0:0.5]", "eci-hex-regroup"]),
-    "eci-story-45": ((1080, 1350), ["eci-hero-booth-map", "eci-hero-paper-night", "eci-india-to-bihar-3d-45",
-                                    "eci-orange-to-navy-45"]),
-    "eci-story-sq": ((1080, 1080), ["eci-hero-paper-night-phone", "eci-india-to-bihar-3d-sq",
-                                    "eci-orange-to-navy-sq"]),
-    "eci-story-phone": ((860, 1120), ["eci-india-to-bihar-3d-phone", "eci-orange-to-navy-phone",
-                                      "eci-hex-fly-phone[0:0.5]"]),
-    "home-story-169": ((1080, 606), ["home-document-shatters", "home-letters-to-grid", "home-grid-to-path",
-                                     "home-path-to-graph"]),
-    "home-story-45": ((1080, 1350), ["home-document-shatters-45", "home-letters-to-grid-45",
-                                     "home-path-to-graph-45"]),
-    "home-story-phone": ((860, 1280), ["home-document-shatters-phone", "home-letters-to-grid-phone",
-                                       "home-path-to-graph-phone"]),
-    "home-story-sq": ((1080, 1080), ["home-document-shatters-sq", "home-letters-to-grid-sq"]),
+# Site order, checked on labs.s1d.me (up-eci, the-eci-project, home) section by section.
+# Each step maps a format to a part; "*" is the part used when that format has no own take
+# (it is letterboxed). "name[a:b]" keeps that fraction of a part.
+FORMATS = {"169": (1080, 608), "sq": (1080, 1080), "45": (1080, 1350), "phone": (860, 1280)}
+PAGES = {
+    "up": [{"*": "up-boot[0.06:1]"},                                          # s0 logo boot (first frame is pre-reload)
+           {"169": "up-mapdraw-169", "*": "up-mapdraw"},                      # s1 the roll UP voted on
+           {"*": "up-zoom-part"},                                             # s2 one part at a time
+           {"*": "up-grey-to-red"},                                           # s3 SIR draft
+           {"169": "up-red-to-blue-scan-169", "*": "up-red-to-blue-scan"},    # s4 SIR final
+           {"*": "up-blue-to-2027"},                                          # s5 roll for 2027
+           {"*": "up-map-to-files"}],                                         # s6 1,612 files
+    "eci": [{"*": "eci-boot[0.06:1]"},                                        # logo boot (first frame is pre-reload)
+            {"*": "eci-hero-booth-map"},                                      # hero: 9 lakh booths
+            {"sq": "eci-hero-paper-night-phone", "phone": "eci-hero-paper-night-phone", "*": "eci-hero-paper-night"},
+            {"sq": "eci-india-to-bihar-3d-sq", "45": "eci-india-to-bihar-3d-45",
+             "phone": "eci-india-to-bihar-3d-phone", "*": "eci-india-to-bihar-3d"},   # SIR: Bihar
+            {"*": "eci-bihar-to-india-spread"},                               # SIR spreads to India
+            {"sq": "eci-orange-to-navy-sq", "45": "eci-orange-to-navy-45",
+             "phone": "eci-orange-to-navy-phone", "*": "eci-orange-to-navy"},  # draft vs final
+            {"*": "eci-upbars"},                                              # change: UP bars
+            {"45": "eci-lucknow-3d-45", "phone": "eci-lucknow-3d-phone", "*": "eci-lucknow-3d"},  # Lucknow
+            {"phone": "eci-hex-fly-phone", "*": "eci-hex-fly-loop"},          # pile: hexagon map
+            {"*": "eci-hex-regroup"}],                                        # pile: by roll
+    "home": [{"*": "home-boot[0.06:1]"},                                      # logo boot, tender notice
+             {"sq": "home-document-shatters-sq", "45": "home-document-shatters-45",
+              "phone": "home-document-shatters-phone", "*": "home-document-shatters"},  # a1 scrape
+             {"sq": "home-letters-to-grid-sq", "45": "home-letters-to-grid-45",
+              "phone": "home-letters-to-grid-phone", "*": "home-letters-to-grid"},      # a2 data
+             {"*": "home-grid-to-path"},                                      # a3 finding
+             {"45": "home-path-to-graph-45", "phone": "home-path-to-graph-phone", "*": "home-path-to-graph"},  # a4 team
+             {"*": "home-public"},                                            # a5 public
+             {"*": "home-cards"}],                                            # a6 public records
 }
+CHAINS = {f"{pg}-story-{f}": (size, [step.get(f, step["*"]) for step in steps])
+          for pg, steps in PAGES.items() for f, size in FORMATS.items()}
 
 
 def diff(a, b):
@@ -55,19 +69,31 @@ def load(src, part, size):
     if m[2]:
         frames = frames[int(len(frames) * float(m[2])):int(len(frames) * float(m[3]))]
     if frames[0].size != size:
-        bg = frames[0].getpixel((2, 2))
         k = min(size[0] / frames[0].width, size[1] / frames[0].height)
         nw, nh = round(frames[0].width * k), round(frames[0].height * k)
+        bw, bh = (size[0] - nw) // 2, (size[1] - nh) // 2
+        done = {}
         def fit(f):
-            c = Image.new("RGB", size, bg)
-            c.paste(f.resize((nw, nh), Image.LANCZOS), ((size[0] - nw) // 2, (size[1] - nh) // 2))
+            if id(f) in done:  # resampling repeats the same frame object
+                return done[id(f)]
+            # bars: median colour of the outer 6 px, so the edge tone carries on and content at the edge does not smear
+            r, c = f.resize((nw, nh), Image.LANCZOS), Image.new("RGB", size)
+            soft = lambda im, wh: Image.new("RGB", wh, tuple(int(v) for v in ImageStat.Stat(im).median))
+            if bw:
+                c.paste(soft(r.crop((0, 0, 6, nh)), (bw, nh)), (0, bh))
+                c.paste(soft(r.crop((nw - 6, 0, nw, nh)), (size[0] - bw - nw, nh)), (bw + nw, bh))
+            if bh:
+                c.paste(soft(r.crop((0, 0, nw, 6)), (nw, bh)), (bw, 0))
+                c.paste(soft(r.crop((0, nh - 6, nw, nh)), (nw, size[1] - bh - nh)), (bw, bh + nh))
+            c.paste(r, (bw, bh))
+            done[id(f)] = c
             return c
         frames = [fit(f) for f in frames]
     return frames
 
 
-def trim(frames, keep_head=3, keep_tail=5, still=0.6):
-    """Drop still frames at both ends, keeping a short hold."""
+def trim(frames, keep_head=15, keep_tail=15, still=0.6):
+    """Shorten still holds at both ends to 1 s (a hold can be the effect, e.g. the boot logo)."""
     s = 0
     while s < len(frames) - 1 and diff(frames[s], frames[s + 1]) < still:
         s += 1
@@ -150,7 +176,7 @@ def selftest():
     assert bridge(a, a)[0] == [] and len(bridge(a, b)[0]) == 15
     g = Image.new("RGB", (8, 8), (20, 20, 20)); assert len(bridge(a, g)[0]) == 11
     still = [a] * 10 + [b] + [b] * 10
-    assert len(trim(still)) == 3 + 2 + 5 - 1 + 1, len(trim(still))
+    assert len(trim([a] * 30 + [b] * 30)) == 32, len(trim([a] * 30 + [b] * 30))
     print("selftest ok")
 
 
